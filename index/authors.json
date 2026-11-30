@@ -358,6 +358,18 @@
   ],
   "a f santos": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Programa de Pós-Graduaç\\ a o em Física, Instituto de Física",
+     "Universidade Federal de Mato Grosso, Cuiabá, Brazil"
+    ],
+    "name": "A. F. Santos",
+    "paper": "2611.37255"
+   },
+   {
     "date": "2026-11-26",
     "fields": [
      "gr-qc",
@@ -587,6 +599,20 @@
     "paper": "2611.22718"
    }
   ],
+  "a liam fitzpatrick": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Boston University, Boston, U.S.A"
+    ],
+    "name": "A. Liam Fitzpatrick",
+    "paper": "2611.35090"
+   }
+  ],
   "a lopez hormazabal": [
    {
     "date": "2026-10-27",
@@ -805,6 +831,22 @@
     "paper": "2610.28125"
    }
   ],
+  "a r melikyan": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph",
+     "nlin"
+    ],
+    "inst": [
+     "organization= Centro Internacional de Física, Instituto de Física, Universidade de Brasília, city= Brasília, state= DF, country= Brazil"
+    ],
+    "name": "A. R. Melikyan",
+    "paper": "2611.36667"
+   }
+  ],
   "a r pereira": [
    {
     "date": "2026-11-19",
@@ -939,6 +981,20 @@
     "paper": "2610.27430"
    }
   ],
+  "a sedrakyan": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Alikhanyan National Science Laboratory, Armenia"
+    ],
+    "name": "A. Sedrakyan",
+    "paper": "2611.36439"
+   }
+  ],
   "a shekhter": [
    {
     "date": "2026-10-14",
@@ -1060,6 +1116,20 @@
     ],
     "name": "A. V. Kavokin",
     "paper": "2611.34482"
+   }
+  ],
+  "a v kotikov": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Joint Institute for Nuclear Research, Russia"
+    ],
+    "name": "A. V. Kotikov",
+    "paper": "2611.37308"
    }
   ],
   "a v kuzikova": [
@@ -1460,6 +1530,21 @@
     "paper": "2611.03207"
    }
   ],
+  "abhay ashtekar": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th",
+     "physics"
+    ],
+    "inst": [
+     "Physics Department, The Pennsylvania State, University, University Park, USA"
+    ],
+    "name": "Abhay Ashtekar",
+    "paper": "2611.36713"
+   }
+  ],
   "abhay katyal": [
    {
     "date": "2026-10-12",
@@ -1713,6 +1798,19 @@
     "paper": "2611.18521"
    }
   ],
+  "abouzeid m shalaby": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics and Materials Sciences, College of Arts and Sciences, Qatar University, Al Tarfa, Qatar"
+    ],
+    "name": "Abouzeid M. Shalaby",
+    "paper": "2611.35873"
+   }
+  ],
   "acacia lee": [
    {
     "date": "2026-10-23",
@@ -1858,6 +1956,19 @@
     "paper": "2610.32457"
    }
   ],
+  "adelina a orlandini": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Instituto de Física Rosario (CONICET) and Facultad de Ciencias Exactas, Ingeniería y Agrimensura, Universidad Nacional de Rosario, Argentina"
+    ],
+    "name": "Adelina A. Orlandini",
+    "paper": "2611.36282"
+   }
+  ],
   "adil belhaj": [
    {
     "date": "2026-11-13",
@@ -1946,6 +2057,19 @@
   ],
   "adolfo cisterna": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Sede Esmeralda, Universidad de Tarapacá, Iquique, Chile",
+     "Institute of Theoretical Physics, Faculty of Mathematics and Physics, Charles University, Czech Republic"
+    ],
+    "name": "Adolfo Cisterna",
+    "paper": "2611.36214"
+   },
+   {
     "date": "2026-10-16",
     "fields": [
      "gr-qc",
@@ -2025,6 +2149,22 @@
     ],
     "name": "Adriano Amaricci",
     "paper": "2610.34470"
+   }
+  ],
+  "adriano de medeiros da silva": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph",
+     "nlin"
+    ],
+    "inst": [
+     "organization= Departamento de Matemática, Instituto de Ciências Exatas, Universidade de Brasília, city= Brasília, state= DF, country= Brazil"
+    ],
+    "name": "Adriano de Medeiros da Silva",
+    "paper": "2611.36667"
    }
   ],
   "adrien kuntz": [
@@ -2127,6 +2267,19 @@
     ],
     "name": "Agnes Roberts",
     "paper": "2611.11033"
+   }
+  ],
+  "agung nugroho": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Faculty of Mathematics and Natural Sciences, Institut Teknologi Bandung, Indonesia"
+    ],
+    "name": "Agung Nugroho",
+    "paper": "2611.35219"
    }
   ],
   "agustina pereyra grau": [
@@ -2233,6 +2386,18 @@
    }
   ],
   "ahmed almheiri": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "New York University Abu Dhabi, Abu Dhabi, UAE",
+     "Simons Center for Geometry and Physics, Stony Brook University, Stony Brook, NY, USA"
+    ],
+    "name": "Ahmed Almheiri",
+    "paper": "2611.35086"
+   },
    {
     "date": "2026-10-23",
     "fields": [
@@ -2704,6 +2869,19 @@
     "paper": "2610.19727"
    }
   ],
+  "akira takahashi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Graduate School of Engineering, Nagoya Institute of Technology, Showa-ku, Gokiso-cho, Nagoya, Japan"
+    ],
+    "name": "Akira Takahashi",
+    "paper": "2611.35581"
+   }
+  ],
   "akira yasui": [
    {
     "date": "2026-11-17",
@@ -2856,6 +3034,19 @@
     ],
     "name": "Alan Zhang",
     "paper": "2610.24905"
+   }
+  ],
+  "alaric l sanders": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Dahlem Center for Complex Quantum Systems and Fachbereich Physik, Freie Universität Berlin, Germany"
+    ],
+    "name": "Alaric L. Sanders",
+    "paper": "2611.36566"
    }
   ],
   "alba grassi": [
@@ -3127,6 +3318,19 @@
     ],
     "name": "Aldo Vera",
     "paper": "2610.13566"
+   }
+  ],
+  "aleena grace tojan": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Indian Institute of Technology Kanpur, India"
+    ],
+    "name": "Aleena Grace Tojan",
+    "paper": "2611.36448"
    }
   ],
   "alejandro ayala": [
@@ -3480,6 +3684,20 @@
     "paper": "2610.24072"
    }
   ],
+  "alessandro huaman": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Sección Física, Departamento de Ciencias, Pontificia Universidad Católica del Perú, Av. Universitaria 1801, San Miguel, Peru"
+    ],
+    "name": "Alessandro Huaman",
+    "paper": "2611.35013"
+   }
+  ],
   "alessandro mariani": [
    {
     "date": "2026-11-13",
@@ -3798,6 +4016,20 @@
     ],
     "name": "Alex Levchenko",
     "paper": "2610.36332"
+   }
+  ],
+  "alex prygarin": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Ariel University, Israel"
+    ],
+    "name": "Alex Prygarin",
+    "paper": "2611.37918"
    }
   ],
   "alex ratcliffe": [
@@ -4562,6 +4794,20 @@
     "paper": "2611.03221"
    }
   ],
+  "alfio bonanno": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "INFN, Sezione di Catania, Italy"
+    ],
+    "name": "Alfio Bonanno",
+    "paper": "2611.35693"
+   }
+  ],
   "alfio m bonanno": [
    {
     "date": "2026-10-21",
@@ -4890,6 +5136,19 @@
     "paper": "2611.07153"
    }
   ],
+  "alireza shabani": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "CAMD, Department of Physics, Technical University of Denmark, Denmark"
+    ],
+    "name": "Alireza Shabani",
+    "paper": "2611.37449"
+   }
+  ],
   "alison warman": [
    {
     "date": "2026-11-20",
@@ -5185,6 +5444,19 @@
     ],
     "name": "Amaury Marchon",
     "paper": "2611.18841"
+   }
+  ],
+  "amel kaibi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Laboratory of Computational Physics and Quantum Phenomena, Cheikh Larbi Tebessi university, Tebessa, Algeria"
+    ],
+    "name": "Amel Kaibi",
+    "paper": "2611.37820"
    }
   ],
   "ameya chavda": [
@@ -5808,6 +6080,19 @@
    }
   ],
   "andrea olzi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th",
+     "nucl-th"
+    ],
+    "inst": [
+     "Université Paris Cité, CNRS, Astroparticule et Cosmologie, France"
+    ],
+    "name": "Andrea Olzi",
+    "paper": "2611.36510"
+   },
    {
     "date": "2026-11-09",
     "fields": [
@@ -7233,6 +7518,20 @@
     "paper": "2610.12672"
    }
   ],
+  "antonello sindona": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Dipartimento di Fisica, Università della Calabria, Italy",
+     "INFN, Gruppo collegato di Cosenza, Italy"
+    ],
+    "name": "Antonello Sindona",
+    "paper": "2611.35849"
+   }
+  ],
   "antonino flachi": [
    {
     "date": "2026-11-10",
@@ -7482,6 +7781,18 @@
   ],
   "antti hippelainen": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics and Helsinki Institute of Physics, University of Helsinki, Finland"
+    ],
+    "name": "Antti Hippeläinen",
+    "paper": "2611.35855"
+   },
+   {
     "date": "2026-11-16",
     "fields": [
      "hep-ph",
@@ -7538,6 +7849,17 @@
    }
   ],
   "anurag sarkar": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "National Institute for Theoretical and Computational Sciences, School of Physics, and Mandelstam Institute for Theoretical Physics, University of the Witwatersrand, Johannesburg, South Africa"
+    ],
+    "name": "Anurag Sarkar",
+    "paper": "2611.36448"
+   },
    {
     "date": "2026-10-12",
     "fields": [
@@ -7736,6 +8058,23 @@
     ],
     "name": "Archana Maji",
     "paper": "2610.20301"
+   }
+  ],
+  "ariel kelman": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-lat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Racah Institute of Physics, The Hebrew University of Jerusalem, Givat Ram, Israel",
+     "School of Physics and Astronomy, Tel Aviv University, Israel"
+    ],
+    "name": "Ariel Kelman",
+    "paper": "2611.35237"
    }
   ],
   "ariel mazor": [
@@ -8057,6 +8396,18 @@
   ],
   "arnab sen": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Physical Sciences, Indian Association for the Cultivation of Science, India"
+    ],
+    "name": "Arnab Sen",
+    "paper": "2611.37172"
+   },
+   {
     "date": "2026-11-20",
     "fields": [
      "cond-mat",
@@ -8126,6 +8477,17 @@
    }
   ],
   "arno hiess": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institut Laue-Langevin, France"
+    ],
+    "name": "Arno Hiess",
+    "paper": "2611.36566"
+   },
    {
     "date": "2026-11-24",
     "fields": [
@@ -8516,6 +8878,21 @@
     "paper": "2611.33328"
    }
   ],
+  "ashay sathe": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Institute for Quantum Gravity, Theoretical Physics III, Department of Physics, Friedrich-Alexander-Universität Erlangen-Nürnberg, Germany"
+    ],
+    "name": "Ashay Sathe",
+    "paper": "2611.36434"
+   }
+  ],
   "ashfaque ahmad": [
    {
     "date": "2026-10-30",
@@ -8561,6 +8938,17 @@
    }
   ],
   "ashoke sen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "International Centre for Theoretical Sciences - TIFR"
+    ],
+    "name": "Ashoke Sen",
+    "paper": "2611.35108"
+   },
    {
     "date": "2026-10-21",
     "fields": [
@@ -9182,6 +9570,18 @@
   ],
   "ayan k patra": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Centre for Particle Theory, Department of Mathematical Sciences, Durham University, UK"
+    ],
+    "name": "Ayan K. Patra",
+    "paper": "2611.36576"
+   },
+   {
     "date": "2026-11-26",
     "fields": [
      "gr-qc",
@@ -9233,6 +9633,22 @@
     ],
     "name": "Ayane Tezuka",
     "paper": "2610.13191"
+   }
+  ],
+  "ayanendu dutta": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Department of Physics, Jadavpur University, India",
+     "Department of Physics, Presidency University, India"
+    ],
+    "name": "Ayanendu Dutta",
+    "paper": "2611.37488"
    }
   ],
   "aytul filiz": [
@@ -9306,6 +9722,20 @@
     ],
     "name": "Azadeh Maleknejad",
     "paper": "2610.37610"
+   }
+  ],
+  "azadeh mohammadi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "nlin"
+    ],
+    "inst": [
+     "Departamento de Física, Universidade Federal de Pernambuco, Av. Prof. Moraes Rego, Brazil"
+    ],
+    "name": "Azadeh Mohammadi",
+    "paper": "2611.37463"
    }
   ],
   "azzah a alshehri": [
@@ -9587,6 +10017,22 @@
     "paper": "2610.20770"
    }
   ],
+  "bai bo wang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Hefei National Research Center for Physical Sciences at the Microscale and School of Physical Sciences, University of Science and Technology of China, China",
+     "Hefei National Laboratory, University of Science and Technology of China, Hefei, China"
+    ],
+    "name": "Bai-Bo Wang",
+    "paper": "2611.37575"
+   }
+  ],
   "bai he yao": [
    {
     "date": "2026-10-27",
@@ -9640,6 +10086,21 @@
     ],
     "name": "Baizhou Jin",
     "paper": "2611.34633"
+   }
+  ],
+  "bao duy le": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Faculty of Physics and Engineering Physics, University of Science, Ho Chi Minh City, Vietnam",
+     "Vietnam National University, Ho Chi Minh City, Vietnam"
+    ],
+    "name": "Bao-Duy Le",
+    "paper": "2611.37809"
    }
   ],
   "baojun wu": [
@@ -9698,6 +10159,22 @@
     ],
     "name": "Bar Segura",
     "paper": "2610.25112"
+   }
+  ],
+  "barbod vahedian ghaffari": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Mathematics and Statistics, The University of Melbourne, Parkville, Australia",
+     "School of Mathematics, Monash University, Clayton, Australia",
+     "School of Physics and Astronomy, Monash University, Clayton, Australia"
+    ],
+    "name": "Barbod Vahedian Ghaffari",
+    "paper": "2611.35170"
    }
   ],
   "barry winn": [
@@ -10148,6 +10625,19 @@
     "paper": "2610.26049"
    }
   ],
+  "benjamin kilchmann": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute of Physics, University of Zürich, Switzerland"
+    ],
+    "name": "Benjamin Kilchmann",
+    "paper": "2611.35083"
+   }
+  ],
   "benjamin knorr": [
    {
     "date": "2026-10-22",
@@ -10286,6 +10776,21 @@
     ],
     "name": "Benjamin T. Zhou",
     "paper": "2610.19713"
+   }
+  ],
+  "benjamin w y redemann": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute for Quantum Matter, William H. Miller III Department of, Physics & Astronomy, Johns Hopkins University, Baltimore, USA",
+     "Department of Chemistry, Johns Hopkins University, Baltimore, USA",
+     "Department of Materials Science and Engineering, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Benjamin W. Y. Redemann",
+    "paper": "2611.35075"
    }
   ],
   "benjamin withers": [
@@ -10803,6 +11308,19 @@
     "paper": "2610.30253"
    }
   ],
+  "bingxin lao": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Princeton University, Princeton, NJ, USA"
+    ],
+    "name": "Bingxin Lao",
+    "paper": "2611.35086"
+   }
+  ],
   "binsong xiong": [
    {
     "date": "2026-10-27",
@@ -11087,6 +11605,19 @@
     ],
     "name": "Boqin Song",
     "paper": "2610.29366"
+   }
+  ],
+  "boran zhou": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "William H. Miller III Department of Physics and Astronomy, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Boran Zhou",
+    "paper": "2611.37958"
    }
   ],
   "boris de vos": [
@@ -11999,7 +12530,34 @@
     "paper": "2610.38966"
    }
   ],
+  "c w j beenakker": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Instituut-Lorentz, Universiteit Leiden, The Netherlands"
+    ],
+    "name": "C. W. J. Beenakker",
+    "paper": "2611.37715"
+   }
+  ],
   "c wetterich": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Institut für Theoretische Physik, Universität Heidelberg, Germany"
+    ],
+    "name": "C. Wetterich",
+    "paper": "2611.37829"
+   },
    {
     "date": "2026-11-13",
     "fields": [
@@ -12574,6 +13132,18 @@
    }
   ],
   "carlos herdeiro": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Departamento de Matemática da Universidade de Aveiro and Centre for Research and Development in Mathematics and Applications (CIDMA), Campus de Santiago, Portugal"
+    ],
+    "name": "Carlos Herdeiro",
+    "paper": "2611.36214"
+   },
    {
     "date": "2026-11-04",
     "fields": [
@@ -13256,6 +13826,20 @@
     "paper": "2611.24288"
    }
   ],
+  "chao han": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Institute of Natural Sciences, Westlake Institute for Advanced Study, China"
+    ],
+    "name": "Chao Han",
+    "paper": "2611.36504"
+   }
+  ],
   "chao hsiang sheu": [
    {
     "date": "2026-11-11",
@@ -13759,6 +14343,22 @@
     "paper": "2610.21154"
    }
   ],
+  "chengrui yang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics, Huazhong University of Science and Technology, Wuhan, China"
+    ],
+    "name": "Chengrui Yang",
+    "paper": "2611.37037"
+   }
+  ],
   "chenliang su": [
    {
     "date": "2026-10-30",
@@ -14101,6 +14701,21 @@
     "paper": "2610.28718"
    }
   ],
+  "christian copetti": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-lat",
+     "hep-th"
+    ],
+    "inst": [
+     "Mathematical Institute, University of Oxford, Radcliffe Observatory Quarter, United Kingdom"
+    ],
+    "name": "Christian Copetti",
+    "paper": "2611.36666"
+   }
+  ],
   "christian ecker": [
    {
     "date": "2026-11-06",
@@ -14113,6 +14728,21 @@
     ],
     "name": "Christian Ecker",
     "paper": "2611.07007"
+   }
+  ],
+  "christian ferko": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cs",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Northeastern University, Boston, USA",
+     "The NSF Institute for Artificial Intelligence and Fundamental Interactions"
+    ],
+    "name": "Christian Ferko",
+    "paper": "2611.36751"
    }
   ],
   "christian gerard": [
@@ -14797,6 +15427,20 @@
     "paper": "2611.26597"
    }
   ],
+  "claudelle capasia madjuogang sandeu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Ariel University, Israel"
+    ],
+    "name": "Claudelle Capasia Madjuogang Sandeu",
+    "paper": "2611.37918"
+   }
+  ],
   "claudia de rham": [
    {
     "date": "2026-11-03",
@@ -14937,6 +15581,19 @@
     ],
     "name": "Claudio Furtado",
     "paper": "2611.00568"
+   }
+  ],
+  "claudio j gazza": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Instituto de Física Rosario (CONICET) and Facultad de Ciencias Exactas, Ingeniería y Agrimensura, Universidad Nacional de Rosario, Argentina"
+    ],
+    "name": "Claudio J. Gazza",
+    "paper": "2611.36282"
    }
   ],
   "claudio munoz": [
@@ -15979,6 +16636,18 @@
   ],
   "d y xing": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "National Laboratory of Solid State Microstructures and Department of, Physics, Nanjing University, China",
+     "Collaborative Innovation Center of Advanced Microstructures, Nanjing, University, China"
+    ],
+    "name": "D. Y. Xing",
+    "paper": "2611.36192"
+   },
+   {
     "date": "2026-10-28",
     "fields": [
      "cond-mat"
@@ -16319,6 +16988,20 @@
     ],
     "name": "Daniel Boyanovsky",
     "paper": "2611.10287"
+   }
+  ],
+  "daniel c hackett": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cs",
+     "hep-th"
+    ],
+    "inst": [
+     "Institute for Nuclear Theory, University of Washington, Seattle, USA"
+    ],
+    "name": "Daniel C. Hackett",
+    "paper": "2611.36751"
    }
   ],
   "daniel e parker": [
@@ -16953,6 +17636,21 @@
     "paper": "2610.37302"
    }
   ],
+  "daniele roselli": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th",
+     "nucl-th"
+    ],
+    "inst": [
+     "School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen), Longgang, Shenzhen, Guangdong, China"
+    ],
+    "name": "Daniele Roselli",
+    "paper": "2611.36510"
+   }
+  ],
   "daniele toniolo": [
    {
     "date": "2026-11-23",
@@ -17180,6 +17878,17 @@
   ],
   "darren c peets": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institut für Festkörper- und Materialphysik, Technische Universität Dresden, Germany"
+    ],
+    "name": "Darren C. Peets",
+    "paper": "2611.36566"
+   },
+   {
     "date": "2026-11-18",
     "fields": [
      "cond-mat"
@@ -17272,6 +17981,17 @@
    }
   ],
   "david a kosower": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Institut de Physique Théorique, CEA, CNRS, Université Paris-Saclay, France"
+    ],
+    "name": "David A. Kosower",
+    "paper": "2611.37852"
+   },
    {
     "date": "2026-11-25",
     "fields": [
@@ -17384,6 +18104,20 @@
     ],
     "name": "David Ceperley",
     "paper": "2611.25178"
+   }
+  ],
+  "david choque quispe": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Sección Física, Departamento de Ciencias, Pontificia Universidad Católica del Perú, Av. Universitaria 1801, San Miguel, Peru"
+    ],
+    "name": "David Choque Quispe",
+    "paper": "2611.35013"
    }
   ],
   "david dudal": [
@@ -17835,6 +18569,22 @@
     ],
     "name": "Davide Gaiotto",
     "paper": "2611.18539"
+   }
+  ],
+  "davide panella": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Dipartimento di Fisica e Geologia, Università di Perugia, I.N.F.N. Sezione di Perugia, Italy",
+     "Center of Gravity, Niels Bohr Institute, Copenhagen University, Denmark"
+    ],
+    "name": "Davide Panella",
+    "paper": "2611.35107"
    }
   ],
   "davide polvara": [
@@ -18347,6 +19097,20 @@
     "paper": "2611.05471"
    }
   ],
+  "deren liu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Nanyang Technological University, Singapore"
+    ],
+    "name": "Deren Liu",
+    "paper": "2611.35342"
+   }
+  ],
   "devajyoti mukherjee": [
    {
     "date": "2026-11-03",
@@ -18848,6 +19612,19 @@
     "paper": "2611.07637"
    }
   ],
+  "dimitri corradini": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Max Planck Institute for Physics, Germany"
+    ],
+    "name": "Dimitri Corradini",
+    "paper": "2611.37115"
+   }
+  ],
   "dimitrije stepanenko": [
    {
     "date": "2026-11-18",
@@ -18922,6 +19699,21 @@
     ],
     "name": "Dimitris Saraidaris",
     "paper": "2610.20790"
+   }
+  ],
+  "dine ousmane samary": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Faculté des Sciences et Techniques (ICMPA-UNESCO Chair), Université d'Abomey-Calavi, Benin"
+    ],
+    "name": "Dine Ousmane Samary",
+    "paper": "2611.37324"
    }
   ],
   "dinesh dixit": [
@@ -19019,6 +19811,19 @@
     ],
     "name": "Dipan Sengupta",
     "paper": "2610.19575"
+   }
+  ],
+  "diptarka das": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Indian Institute of Technology Kanpur, India"
+    ],
+    "name": "Diptarka Das",
+    "paper": "2611.36448"
    }
   ],
   "dipten bhattacharya": [
@@ -19192,6 +19997,17 @@
    }
   ],
   "dmytro s inosov": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institut für Festkörper- und Materialphysik, Technische Universität Dresden, Germany"
+    ],
+    "name": "Dmytro S. Inosov",
+    "paper": "2611.36566"
+   },
    {
     "date": "2026-11-18",
     "fields": [
@@ -20049,6 +20865,20 @@
     "paper": "2610.14857"
    }
   ],
+  "e s moreira jr": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Instituto de Matemática e Computaç\\ a o, Universidade Federal de Itajubá"
+    ],
+    "name": "E. S. Moreira Jr",
+    "paper": "2611.35045"
+   }
+  ],
   "e shintani": [
    {
     "date": "2026-11-03",
@@ -20156,6 +20986,20 @@
     ],
     "name": "Edgar Josué Landinez Borda",
     "paper": "2610.39894"
+   }
+  ],
+  "edilberto o silva": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Programa de Pós-Gradua c\\ ao em Física & Coordena c\\ ao do Curso de Física -- Bacharelado, Universidade Federal do Maranh\\ a o, Maranh\\ a o, Brazil"
+    ],
+    "name": "Edilberto O. Silva",
+    "paper": "2611.36082"
    }
   ],
   "edmund j copeland": [
@@ -21238,6 +22082,21 @@
     "paper": "2610.30259"
    }
   ],
+  "emmanuel m po takou": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Faculté des Sciences et Techniques (ICMPA-UNESCO Chair), Université d'Abomey-Calavi, Benin"
+    ],
+    "name": "Emmanuel M'po Takou",
+    "paper": "2611.37324"
+   }
+  ],
   "emmanuel n saridakis": [
    {
     "date": "2026-11-04",
@@ -21581,6 +22440,22 @@
     ],
     "name": "Erez Berg",
     "paper": "2611.05555"
+   }
+  ],
+  "erez zohar": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-lat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Physics and Astronomy, Tel Aviv University, Israel"
+    ],
+    "name": "Erez Zohar",
+    "paper": "2611.35237"
    }
   ],
   "erhai zhao": [
@@ -22473,6 +23348,19 @@
     "paper": "2611.14001"
    }
   ],
+  "f l carneiro": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Universidade Federal do Norte do Tocantins, Departamento de Física, TO, Brazil"
+    ],
+    "name": "F. L. Carneiro",
+    "paper": "2611.37255"
+   }
+  ],
   "f l pratt": [
    {
     "date": "2026-10-12",
@@ -22753,6 +23641,20 @@
     ],
     "name": "Fabian Wagner",
     "paper": "2611.07026"
+   }
+  ],
+  "fabiano c simas": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "nlin"
+    ],
+    "inst": [
+     "Departamento de Física, Universidade Federal do Maranhão, Av. dos Portugueses, Brazil"
+    ],
+    "name": "Fabiano C. Simas",
+    "paper": "2611.37463"
    }
   ],
   "fabio a meanti": [
@@ -23985,6 +24887,19 @@
     "paper": "2610.29635"
    }
   ],
+  "felix wirth": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "II. Physikalisches Institut, Universität zu Köln, Germany"
+    ],
+    "name": "Felix Wirth",
+    "paper": "2611.35219"
+   }
+  ],
   "feng chen": [
    {
     "date": "2026-10-14",
@@ -24548,6 +25463,19 @@
     "paper": "2610.26373"
    }
   ],
+  "francesca mazzei": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Dipartimento di Fisica, Università della Calabria, Italy"
+    ],
+    "name": "Francesca Mazzei",
+    "paper": "2611.35849"
+   }
+  ],
   "francesco aprile": [
    {
     "date": "2026-11-16",
@@ -24727,6 +25655,21 @@
     "paper": "2611.15873"
    }
   ],
+  "francesco marzocco": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Dipartimento di Fisica e Geologia, Università di Perugia, I.N.F.N. Sezione di Perugia, Italy"
+    ],
+    "name": "Francesco Marzocco",
+    "paper": "2611.35107"
+   }
+  ],
   "francesco murgia": [
    {
     "date": "2026-10-27",
@@ -24796,6 +25739,19 @@
     ],
     "name": "Francesco Parisen Toldin",
     "paper": "2610.23221"
+   }
+  ],
+  "francesco petocchi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics, University of Fribourg, Switzerland"
+    ],
+    "name": "Francesco Petocchi",
+    "paper": "2611.35336"
    }
   ],
   "francesco pio de cosmo": [
@@ -25290,6 +26246,20 @@
   ],
   "fumiya sano": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Graduate School of Arts and Sciences, The University of Tokyo, Komaba, Meguro-ku, Japan"
+    ],
+    "name": "Fumiya Sano",
+    "paper": "2611.35959"
+   },
+   {
     "date": "2026-11-23",
     "fields": [
      "astro-ph",
@@ -25394,6 +26364,20 @@
     ],
     "name": "G. Aeppli",
     "paper": "2611.03635"
+   }
+  ],
+  "g alencar": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Departamento de Física, Universidade Federal do Ceará, Campus do Pici, Ceará, Brazil"
+    ],
+    "name": "G. Alencar",
+    "paper": "2611.35046"
    }
   ],
   "g arnav naidu": [
@@ -26443,6 +27427,22 @@
   ],
   "gerardo adesso": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cs",
+     "hep-th",
+     "math",
+     "math-ph",
+     "physics",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Mathematical Sciences and Centre for Mathematics and, Theoretical Physics of Quantum Non-Equilibrium Systems, University of Nottingham, University Park, United Kingdom"
+    ],
+    "name": "Gerardo Adesso",
+    "paper": "2611.33955"
+   },
+   {
     "date": "2026-11-18",
     "fields": [
      "hep-th",
@@ -26572,6 +27572,19 @@
     "paper": "2610.23770"
    }
   ],
+  "german g blesio": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Instituto de Física Rosario (CONICET) and Facultad de Ciencias Exactas, Ingeniería y Agrimensura, Universidad Nacional de Rosario, Argentina"
+    ],
+    "name": "Germán G. Blesio",
+    "paper": "2611.36282"
+   }
+  ],
   "german varona": [
    {
     "date": "2026-11-03",
@@ -26584,6 +27597,35 @@
     ],
     "name": "Germán Varona",
     "paper": "2611.00235"
+   }
+  ],
+  "gerrit niederhoff": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute of Physics, University of Zürich, Switzerland"
+    ],
+    "name": "Gerrit Niederhoff",
+    "paper": "2611.35083"
+   }
+  ],
+  "gertian roose": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-lat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Physics and Astronomy, Tel Aviv University, Israel"
+    ],
+    "name": "Gertian Roose",
+    "paper": "2611.35237"
    }
   ],
   "gesa r siemann": [
@@ -26788,6 +27830,21 @@
     ],
     "name": "Gianluca Di Natale",
     "paper": "2610.14052"
+   }
+  ],
+  "gianluca grignani": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Dipartimento di Fisica e Geologia, Università di Perugia, I.N.F.N. Sezione di Perugia, Italy"
+    ],
+    "name": "Gianluca Grignani",
+    "paper": "2611.35107"
    }
   ],
   "gianluca stefanucci": [
@@ -27073,6 +28130,22 @@
     "paper": "2611.07058"
    }
   ],
+  "giovanni maria tomaselli": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Natural Sciences, Institute for Advanced Study, Princeton, USA"
+    ],
+    "name": "Giovanni Maria Tomaselli",
+    "paper": "2611.35084"
+   }
+  ],
   "giovanni otalora": [
    {
     "date": "2026-11-04",
@@ -27252,6 +28325,21 @@
     ],
     "name": "Glenn Wagner",
     "paper": "2610.20522"
+   }
+  ],
+  "go noshita": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Center for High Energy Physics, Peking University, Beijing, China"
+    ],
+    "name": "Go Noshita",
+    "paper": "2611.36360"
    }
   ],
   "godwin martin": [
@@ -27956,6 +29044,20 @@
     "paper": "2610.31749"
    }
   ],
+  "guillermo ramirez ulloa": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Departamento de Física, Universidad Nacional de Trujillo, Ciudad Universitaria, Trujillo, La Libertad, Perú"
+    ],
+    "name": "Guillermo Ramírez-Ulloa",
+    "paper": "2611.35013"
+   }
+  ],
   "gun gunal": [
    {
     "date": "2026-10-20",
@@ -28140,6 +29242,20 @@
     "paper": "2610.26822"
    }
   ],
+  "gustavo alonso tapia mantilla": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Departamento de Ciencias, UPN - Universidad Privada del Norte, Trujillo, La Libertad, Perú"
+    ],
+    "name": "Gustavo Alonso Tapia Mantilla",
+    "paper": "2611.35013"
+   }
+  ],
   "gustavo e scuseria": [
    {
     "date": "2026-11-17",
@@ -28232,6 +29348,20 @@
     "paper": "2611.09442"
    }
   ],
+  "gustavo m yoshitome": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Departamento de Física, Universidade Estadual de Londrina, Londrina, PR, Brasil",
+     "Instituto Federal do Paraná, Campus Astorga, Astorga, PR, Brasil"
+    ],
+    "name": "Gustavo M. Yoshitome",
+    "paper": "2611.36358"
+   }
+  ],
   "guyixue gao": [
    {
     "date": "2026-11-10",
@@ -28290,6 +29420,17 @@
   ],
   "h babaei aghbolagh": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Institute of Fundamental Physics and Quantum Technology, & School of Physical Science and Technology, Ningbo University, Ningbo, China"
+    ],
+    "name": "H. Babaei-Aghbolagh",
+    "paper": "2611.36550"
+   },
+   {
     "date": "2026-10-28",
     "fields": [
      "hep-th"
@@ -28310,17 +29451,6 @@
     ],
     "name": "H. Babaei-Aghbolagh",
     "paper": "2610.33887"
-   },
-   {
-    "date": "2026-10-27",
-    "fields": [
-     "hep-th"
-    ],
-    "inst": [
-     "Institute of Fundamental Physics and Quantum Technology, & School of Physical Science and Technology, Ningbo University, Ningbo, China"
-    ],
-    "name": "H. Babaei-Aghbolagh",
-    "paper": "2610.35135"
    }
   ],
   "h diego rosales": [
@@ -28361,6 +29491,20 @@
     ],
     "name": "H. Eisaki",
     "paper": "2610.21305"
+   }
+  ],
+  "h geng": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "College of Physics, Nanjing University of Aeronautics and Astronautics, China",
+     "Key Laboratory of Aerospace Information Materials and Physics (NUAA), MIIT, China"
+    ],
+    "name": "H. Geng",
+    "paper": "2611.36192"
    }
   ],
   "h j grafe": [
@@ -28696,6 +29840,21 @@
     ],
     "name": "Hai-Dong Li",
     "paper": "2610.36686"
+   }
+  ],
+  "hai jun liao": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Beijing National Laboratory for Condensed Matter Physics and Institute of Physics, Chinese Academy of Sciences, China"
+    ],
+    "name": "Hai-Jun Liao",
+    "paper": "2611.37575"
    }
   ],
   "hai long deng": [
@@ -29358,6 +30517,19 @@
     "paper": "2611.07030"
    }
   ],
+  "hao dai": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Shanghai University, China"
+    ],
+    "name": "Hao Dai",
+    "paper": "2611.37620"
+   }
+  ],
   "hao deng": [
    {
     "date": "2026-10-21",
@@ -29521,6 +30693,19 @@
    }
   ],
   "hao song": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Institute of Theoretical Physics, Chinese Academy of Sciences, China"
+    ],
+    "name": "Hao Song",
+    "paper": "2611.37575"
+   },
    {
     "date": "2026-10-30",
     "fields": [
@@ -30257,6 +31442,20 @@
     "paper": "2611.18294"
    }
   ],
+  "hector parra de freitas": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Mathematical Sciences & STAG Research Centre, University of Southampton [ ] Southampton, UK",
+     "Jefferson Physical Laboratory, Harvard University [ ] Cambridge, USA"
+    ],
+    "name": "Héctor Parra De Freitas",
+    "paper": "2611.37764"
+   }
+  ],
   "hector puerta ramisa": [
    {
     "date": "2026-11-16",
@@ -30473,6 +31672,19 @@
     ],
     "name": "Henri Menke",
     "paper": "2611.20263"
+   }
+  ],
+  "henrik jacobsen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Nanoscience Center, Niels Bohr Institute, University of Copenhagen, Denmark"
+    ],
+    "name": "Henrik Jacobsen",
+    "paper": "2611.36015"
    }
   ],
   "henrik jurgens": [
@@ -30849,6 +32061,20 @@
     ],
     "name": "Himanshu Parihar",
     "paper": "2611.15623"
+   }
+  ],
+  "hing nin chan": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China",
+     "Center for Theoretical Condensed Matter Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China"
+    ],
+    "name": "Hing Nin Chan",
+    "paper": "2611.37788"
    }
   ],
   "hiraku saito": [
@@ -31355,6 +32581,31 @@
   ],
   "hoi chun po": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Department of Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China",
+     "Center for Theoretical Condensed Matter Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China"
+    ],
+    "name": "Hoi Chun Po",
+    "paper": "2611.36462"
+   },
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China",
+     "Center for Theoretical Condensed Matter Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China"
+    ],
+    "name": "Hoi Chun Po",
+    "paper": "2611.37788"
+   },
+   {
     "date": "2026-11-26",
     "fields": [
      "cond-mat"
@@ -31446,6 +32697,20 @@
     ],
     "name": "Hong-Hao Zhang",
     "paper": "2611.22890"
+   }
+  ],
+  "hong hao zhuang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics, Peking University, China"
+    ],
+    "name": "Hong-Hao Zhuang",
+    "paper": "2611.37254"
    }
   ],
   "hong jian he": [
@@ -31779,6 +33044,21 @@
     "paper": "2611.11616"
    }
   ],
+  "houri christina tarazi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Kavli Institute for Cosmological Physics, University of Chicago [ ] Chicago, USA",
+     "Leinweber Institute for Theoretical Physics, University of Chicago [ ] Chicago, USA",
+     "Jefferson Physical Laboratory, Harvard University [ ] Cambridge, USA"
+    ],
+    "name": "Houri-Christina Tarazi",
+    "paper": "2611.37764"
+   }
+  ],
   "houssam sabri": [
    {
     "date": "2026-11-24",
@@ -31824,6 +33104,20 @@
    }
   ],
   "hua xing zhu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics, Peking University, China",
+     "Center for High Energy Physics, Peking University, China",
+     "Southern Center for Nuclear-Science Theory (SCNT), Institute of Modern Physics, Chinese Academy of Sciences, Guangdong Province, China"
+    ],
+    "name": "Hua Xing Zhu",
+    "paper": "2611.37254"
+   },
    {
     "date": "2026-11-13",
     "fields": [
@@ -32010,6 +33304,21 @@
     ],
     "name": "Hui Cheng",
     "paper": "2610.36799"
+   }
+  ],
+  "hui huang chen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Physics, Jiangxi Normal University, China"
+    ],
+    "name": "Hui-Huang Chen",
+    "paper": "2611.37135"
    }
   ],
   "hui ke jin": [
@@ -32337,6 +33646,20 @@
     ],
     "name": "Hyunwoo Oh",
     "paper": "2610.31699"
+   }
+  ],
+  "i a kotikov": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Moscow State University, Faculty of Physics, Russia"
+    ],
+    "name": "I. A. Kotikov",
+    "paper": "2611.37308"
    }
   ],
   "i a zaliznyak": [
@@ -33400,6 +34723,19 @@
     "paper": "2611.00309"
    }
   ],
+  "iris serra": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Leiden Institute of Physics, Leiden University, the Netherlands"
+    ],
+    "name": "Iris Serra",
+    "paper": "2611.36015"
+   }
+  ],
   "iris van gemeren": [
    {
     "date": "2026-11-17",
@@ -34085,6 +35421,20 @@
     "paper": "2610.12645"
    }
   ],
+  "j l de oliveira": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Colegiado do Curso de Física, Universidade Estadual do Sudoeste da Bahia, Campus Juvino Oliveira, Itapetinga (BA), Brazil"
+    ],
+    "name": "J. L. de Oliveira",
+    "paper": "2611.36082"
+   }
+  ],
   "j lass": [
    {
     "date": "2026-10-14",
@@ -34644,6 +35994,17 @@
   ],
   "jacopo papalini": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics and Astronomy, Ghent University, Belgium"
+    ],
+    "name": "Jacopo Papalini",
+    "paper": "2611.36321"
+   },
+   {
     "date": "2026-11-24",
     "fields": [
      "hep-th"
@@ -35152,6 +36513,37 @@
     ],
     "name": "James Gray",
     "paper": "2610.12554"
+   }
+  ],
+  "james halverson": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cs",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Northeastern University, Boston, USA",
+     "The NSF Institute for Artificial Intelligence and Fundamental Interactions"
+    ],
+    "name": "James Halverson",
+    "paper": "2611.36751"
+   }
+  ],
+  "james ingoldby": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-lat",
+     "hep-th"
+    ],
+    "inst": [
+     "Institute for Particle Physics Phenomenology",
+     "Durham University, UK",
+     "Theoretical Physics Department, CERN, CH"
+    ],
+    "name": "James Ingoldby",
+    "paper": "2611.35098"
    }
   ],
   "james l pinfold": [
@@ -35714,6 +37106,20 @@
     "paper": "2611.09469"
    }
   ],
+  "javier e gonzalez": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Departamento de Física, Universidade Federal de Sergipe, São Cristovão, Sergipe, Brazil"
+    ],
+    "name": "Javier E. Gonzalez",
+    "paper": "2611.36082"
+   }
+  ],
   "javier f landaeta": [
    {
     "date": "2026-11-24",
@@ -36150,6 +37556,19 @@
     "paper": "2610.20790"
    }
   ],
+  "jens mettler": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "II. Physikalisches Institut, Universität zu Köln, Germany"
+    ],
+    "name": "Jens Mettler",
+    "paper": "2611.35219"
+   }
+  ],
   "jeong han kim": [
    {
     "date": "2026-11-13",
@@ -36466,6 +37885,20 @@
     "paper": "2611.15862"
    }
   ],
+  "jesus jimenez rodriguez": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Física Teòrica: Informació i Fenòmens Quàntics, Departament de Física, Universitat Autònoma de Barcelona, Spain"
+    ],
+    "name": "Jesús Jiménez-Rodríguez",
+    "paper": "2611.34401"
+   }
+  ],
   "jesus zavala": [
    {
     "date": "2026-10-14",
@@ -36602,6 +38035,22 @@
     ],
     "name": "Ji-Yang Wang",
     "paper": "2610.27084"
+   }
+  ],
+  "ji ze xu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Hefei National Research Center for Physical Sciences at the Microscale and School of Physical Sciences, University of Science and Technology of China, China",
+     "Hefei National Laboratory, University of Science and Technology of China, Hefei, China"
+    ],
+    "name": "Ji-Ze Xu",
+    "paper": "2611.37575"
    }
   ],
   "jia cheng song": [
@@ -36837,6 +38286,19 @@
     "paper": "2611.17414"
    }
   ],
+  "jiacheng zhang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "State Key Laboratory of Quantum Functional Materials, School of Physical Science and Technology, ShanghaiTech University, China"
+    ],
+    "name": "Jiacheng Zhang",
+    "paper": "2611.36015"
+   }
+  ],
   "jiadong zang": [
    {
     "date": "2026-11-24",
@@ -36876,6 +38338,21 @@
     ],
     "name": "Jiahao Yang",
     "paper": "2610.29916"
+   }
+  ],
+  "jiahao zheng": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Department of Physics and Center for Field Theory & Particle Physics, Fudan University, China"
+    ],
+    "name": "Jiahao Zheng",
+    "paper": "2611.36360"
    }
   ],
   "jiahe chang": [
@@ -37191,6 +38668,19 @@
     "paper": "2611.01507"
    }
   ],
+  "jianda wu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "School of Physics Science and Engineering, Tongji University, P. R. China"
+    ],
+    "name": "Jianda Wu",
+    "paper": "2611.35856"
+   }
+  ],
   "jiang hao yu": [
    {
     "date": "2026-11-20",
@@ -37274,6 +38764,18 @@
    }
   ],
   "jiangyuan qian": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Particle Physics and Astrophysics, Weizmann Institute of Science, Israel"
+    ],
+    "name": "Jiangyuan Qian",
+    "paper": "2611.36504"
+   },
    {
     "date": "2026-10-21",
     "fields": [
@@ -37384,6 +38886,21 @@
   ],
   "jiaqi chen": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Beijing Key Laboratory of Optical Detection Technology for Oil and Gas, China University of Petroleum-Beijing, China",
+     "Basic Research Center for Energy Interdisciplinary, College of Science, China University of Petroleum-Beijing, China"
+    ],
+    "name": "Jiaqi Chen",
+    "paper": "2611.37144"
+   },
+   {
     "date": "2026-11-04",
     "fields": [
      "hep-ph",
@@ -37409,20 +38926,6 @@
     ],
     "name": "Jiaqi Chen",
     "paper": "2610.27048"
-   },
-   {
-    "date": "2026-10-21",
-    "fields": [
-     "astro-ph",
-     "hep-ph",
-     "hep-th"
-    ],
-    "inst": [
-     "Beijing Key Laboratory of Optical Detection Technology for Oil and Gas, China University of Petroleum-Beijing, China",
-     "Basic Research Center for Energy Interdisciplinary, College of Science, China University of Petroleum-Beijing, China"
-    ],
-    "name": "Jiaqi Chen",
-    "paper": "2610.28526"
    }
   ],
   "jiaqiang li": [
@@ -37453,6 +38956,21 @@
     ],
     "name": "Jiaqing Jiang",
     "paper": "2611.30187"
+   }
+  ],
+  "jiaqun jiang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Center for Geometry and Physics, Institute for Basic Science (IBS), Republic of Korea"
+    ],
+    "name": "Jiaqun Jiang",
+    "paper": "2611.36360"
    }
   ],
   "jiarui liu": [
@@ -37525,6 +39043,21 @@
     ],
     "name": "Jiazheng Hao",
     "paper": "2610.36799"
+   }
+  ],
+  "jibin he": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics and Chongqing Key Laboratory for Strongly Coupled Physics, Chongqing University, P. R. China"
+    ],
+    "name": "Jibin He",
+    "paper": "2611.35596"
    }
   ],
   "jie gu": [
@@ -38630,6 +40163,20 @@
     "paper": "2610.30236"
    }
   ],
+  "joao a a s reis": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Departamento de Ciências Exatas e Naturais, Universidade Estadual do Sudoeste da Bahia, Campus Juvino Oliveira, Itapetinga (BA), Brazil"
+    ],
+    "name": "João A. A. S. Reis",
+    "paper": "2611.36082"
+   }
+  ],
   "joao c inacio": [
    {
     "date": "2026-11-13",
@@ -38642,6 +40189,20 @@
     ],
     "name": "João C. Inácio",
     "paper": "2611.16988"
+   }
+  ],
+  "joao g f campos": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "nlin"
+    ],
+    "inst": [
+     "Física de Materiais, Universidade de Pernambuco, Brazil"
+    ],
+    "name": "João G. F. Campos",
+    "paper": "2611.37463"
    }
   ],
   "joao gomide": [
@@ -38914,6 +40475,19 @@
     "paper": "2611.08592"
    }
   ],
+  "johannes henn": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Max Planck Institute for Physics, Germany"
+    ],
+    "name": "Johannes Henn",
+    "paper": "2611.37115"
+   }
+  ],
   "johannes hofmann": [
    {
     "date": "2026-11-23",
@@ -38941,6 +40515,20 @@
    }
   ],
   "johannes knolle": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Technical University of Munich, TUM School of Natural Sciences, Physics Department, Germany",
+     "Munich Center for Quantum Science and Technology (MCQST), Germany",
+     "Blackett Laboratory, Imperial College London, United Kingdom"
+    ],
+    "name": "Johannes Knolle",
+    "paper": "2611.37785"
+   },
    {
     "date": "2026-10-15",
     "fields": [
@@ -38970,6 +40558,19 @@
     "paper": "2610.41914"
    }
   ],
+  "johannes reuther": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Dahlem Center for Complex Quantum Systems and Fachbereich Physik, Freie Universität Berlin, Germany"
+    ],
+    "name": "Johannes Reuther",
+    "paper": "2611.36566"
+   }
+  ],
   "johannes selisko": [
    {
     "date": "2026-10-21",
@@ -38982,6 +40583,20 @@
     ],
     "name": "Johannes Selisko",
     "paper": "2610.28231"
+   }
+  ],
+  "john calsamiglia": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Física Teòrica: Informació i Fenòmens Quàntics, Departament de Física, Universitat Autònoma de Barcelona, Spain"
+    ],
+    "name": "John Calsamiglia",
+    "paper": "2611.34401"
    }
   ],
   "john f dawson": [
@@ -39389,6 +41004,20 @@
     "paper": "2611.12569"
    }
   ],
+  "jorg schmalian": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute for Theory of Condensed Matter, Karlsruhe Institute of Technology, Germany",
+     "Institute for Quantum Materials and Technologies, Karlsruhe Institute of Technology, Germany"
+    ],
+    "name": "Jörg Schmalian",
+    "paper": "2611.36575"
+   }
+  ],
   "jorge acuna flores": [
    {
     "date": "2026-11-23",
@@ -39602,6 +41231,19 @@
    }
   ],
   "jose barrientos": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Institute of Mathematics of the Czech Academy of Sciences, Czech Republic",
+     "Vicerrectoría de Investigación y Postgrado, Universidad de La Serena, Chile"
+    ],
+    "name": "José Barrientos",
+    "paper": "2611.36214"
+   },
    {
     "date": "2026-10-16",
     "fields": [
@@ -40235,6 +41877,19 @@
     ],
     "name": "Juan Carrasquilla",
     "paper": "2610.22387"
+   }
+  ],
+  "juan maldacena": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Institute for Advanced Study, Princeton, NJ, USA"
+    ],
+    "name": "Juan Maldacena",
+    "paper": "2611.35086"
    }
   ],
   "juan miguel nieto garcia": [
@@ -41949,6 +43604,19 @@
     "paper": "2611.10687"
    }
   ],
+  "kaize wang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Max Planck Institute for the Structure and Dynamics of Matter, Hamburg, Germany"
+    ],
+    "name": "Kaize Wang",
+    "paper": "2611.36575"
+   }
+  ],
   "kalipada das": [
    {
     "date": "2026-10-19",
@@ -42070,6 +43738,23 @@
     "paper": "2610.22101"
    }
   ],
+  "kanji nishii": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Graduate School of Science and Technology, Keio University, Yokohama, Japan",
+     "Quantum Computing Center, Keio University, Kohoku-ku, Yokohama, Japan"
+    ],
+    "name": "Kanji Nishii",
+    "paper": "2611.35959"
+   }
+  ],
   "kanta ono": [
    {
     "date": "2026-10-14",
@@ -42123,6 +43808,35 @@
     "paper": "2610.31737"
    }
   ],
+  "kara farnsworth": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-lat",
+     "hep-th"
+    ],
+    "inst": [
+     "Maxwell Institute for Mathematical Sciences, Department of Mathematics",
+     "Heriot-Watt University, UK"
+    ],
+    "name": "Kara Farnsworth",
+    "paper": "2611.35098"
+   }
+  ],
+  "karam shekh yusuf": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Ariel University, Israel"
+    ],
+    "name": "Karam Shekh Yusuf",
+    "paper": "2611.37918"
+   }
+  ],
   "karen hallberg": [
    {
     "date": "2026-10-19",
@@ -42169,6 +43883,17 @@
   ],
   "karin schmalzl": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Jülich Centre for Neutron Science (JCNS) at ILL, Forschungszentrum Jülich, France"
+    ],
+    "name": "Karin Schmalzl",
+    "paper": "2611.35219"
+   },
+   {
     "date": "2026-10-12",
     "fields": [
      "cond-mat"
@@ -42191,6 +43916,21 @@
     ],
     "name": "Karol Kampf",
     "paper": "2611.18836"
+   }
+  ],
+  "karolina s trombitas": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "HUN-REN Wigner Research Centre for Physics, Hungary",
+     "Department of Theoretical Physics, Institute of Physics, Budapest University of Technology and Economics, Hungary"
+    ],
+    "name": "Karolina S. Trombitás",
+    "paper": "2611.36625"
    }
   ],
   "karsten flensberg": [
@@ -42400,6 +44140,19 @@
     "paper": "2610.36044"
    }
   ],
+  "katsuhiro morita": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics, Tohoku University, Sendai, Japan"
+    ],
+    "name": "Katsuhiro Morita",
+    "paper": "2611.35526"
+   }
+  ],
   "kaushal kumar kesharpu": [
    {
     "date": "2026-11-26",
@@ -42602,6 +44355,21 @@
     ],
     "name": "Kazuhiko Kuroki",
     "paper": "2611.17709"
+   }
+  ],
+  "kazuhiro seki": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "physics",
+     "quant-ph"
+    ],
+    "inst": [
+     "Quantum Computational Science Research Team, RIKEN Center for Quantum Computing (RQC), Wako, Japan"
+    ],
+    "name": "Kazuhiro Seki",
+    "paper": "2611.36816"
    }
   ],
   "kazuki ikeda": [
@@ -42832,6 +44600,20 @@
    }
   ],
   "ke liu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Hefei National Research Center for Physical Sciences at the Microscale and School of Physical Sciences, University of Science and Technology of China, China",
+     "Shanghai Research Center for Quantum Science and CAS Center for Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, China"
+    ],
+    "name": "Ke Liu",
+    "paper": "2611.37575"
+   },
    {
     "date": "2026-11-20",
     "fields": [
@@ -43706,6 +45488,20 @@
     "paper": "2610.22361"
    }
   ],
+  "kirtik singh": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Mathematics and Statistics, The University of Melbourne, Parkville, Australia"
+    ],
+    "name": "Kirtik Singh",
+    "paper": "2611.35170"
+   }
+  ],
   "kirtimaan a mohan": [
    {
     "date": "2026-11-18",
@@ -44337,6 +46133,19 @@
     "paper": "2610.23743"
    }
   ],
+  "kristian s thygesen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "CAMD, Department of Physics, Technical University of Denmark, Denmark"
+    ],
+    "name": "Kristian S. Thygesen",
+    "paper": "2611.37449"
+   }
+  ],
   "kristian tyn kai chung": [
    {
     "date": "2026-11-13",
@@ -44375,6 +46184,21 @@
     ],
     "name": "Kristin Kliemt",
     "paper": "2611.15984"
+   }
+  ],
+  "kristina giesel": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Institute for Quantum Gravity, Theoretical Physics III, Department of Physics, Friedrich-Alexander-Universität Erlangen-Nürnberg, Germany"
+    ],
+    "name": "Kristina Giesel",
+    "paper": "2611.36434"
    }
   ],
   "kristoffer simula": [
@@ -44432,6 +46256,21 @@
     ],
     "name": "Krzysztof Pilch",
     "paper": "2611.33564"
+   }
+  ],
+  "krzysztof stasiewicz": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "hep-th",
+     "physics"
+    ],
+    "inst": [
+     "organization= Space Research Centre, Polish Academy of Sciences, city= Warszawa"
+    ],
+    "name": "Krzysztof Stasiewicz",
+    "paper": "2611.37179"
    }
   ],
   "kseniia mosina": [
@@ -44866,6 +46705,21 @@
     "paper": "2611.03877"
    }
   ],
+  "l lisboa santos": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Departamento de Ciências Exatas e Tecnológicas, Universidade Estadual do Sudoeste da Bahia, Campus Vitória da Conquista, Vitória da Conquista (BA), Brazil",
+     "Programa de Pós-Graduaç\\ a o em Física, Universidade Federal do Maranh\\ a o, Campus Universitário do Bacanga, S\\ a o Luís (MA), Brazil"
+    ],
+    "name": "L. Lisboa-Santos",
+    "paper": "2611.36082"
+   }
+  ],
   "l maio": [
    {
     "date": "2026-10-16",
@@ -45015,6 +46869,20 @@
     ],
     "name": "L. Shen",
     "paper": "2610.17292"
+   }
+  ],
+  "l sheng": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "National Laboratory of Solid State Microstructures and Department of, Physics, Nanjing University, China",
+     "Collaborative Innovation Center of Advanced Microstructures, Nanjing, University, China"
+    ],
+    "name": "L. Sheng",
+    "paper": "2611.36192"
    }
   ],
   "l smejkal": [
@@ -45168,6 +47036,19 @@
     ],
     "name": "Lara Bohnenblust",
     "paper": "2610.26822"
+   }
+  ],
+  "lara kiefer": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "II. Physikalisches Institut, Universität zu Köln, Germany"
+    ],
+    "name": "Lara Kiefer",
+    "paper": "2611.35219"
    }
   ],
   "larissa kiriliuk": [
@@ -46408,7 +48289,31 @@
     "paper": "2610.31717"
    }
   ],
+  "li guo qin": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "School of Mathematics, Physics and Statistics, Shanghai University, of Engineering Science, China"
+    ],
+    "name": "Li-Guo Qin",
+    "paper": "2611.37620"
+   }
+  ],
   "li jun tian": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Shanghai University, China"
+    ],
+    "name": "Li-Jun Tian",
+    "paper": "2611.37620"
+   },
    {
     "date": "2026-11-03",
     "fields": [
@@ -46631,6 +48536,20 @@
     "paper": "2611.02730"
    }
   ],
+  "liangdong hu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics and Electronics, Hunan University, China"
+    ],
+    "name": "Liangdong Hu",
+    "paper": "2611.36504"
+   }
+  ],
   "lianhua he": [
    {
     "date": "2026-11-13",
@@ -46702,6 +48621,19 @@
   ],
   "ligong bian": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics and Chongqing Key Laboratory for Strongly Coupled Physics, Chongqing University, P. R. China"
+    ],
+    "name": "Ligong Bian",
+    "paper": "2611.35596"
+   },
+   {
     "date": "2026-11-17",
     "fields": [
      "astro-ph",
@@ -46727,19 +48659,6 @@
     ],
     "name": "Ligong Bian",
     "paper": "2611.07416"
-   },
-   {
-    "date": "2026-11-04",
-    "fields": [
-     "astro-ph",
-     "hep-ph",
-     "hep-th"
-    ],
-    "inst": [
-     "Department of Physics and Chongqing Key Laboratory for Strongly Coupled Physics, Chongqing University, P. R. China"
-    ],
-    "name": "Ligong Bian",
-    "paper": "2611.04304"
    }
   ],
   "liguo dou": [
@@ -46781,6 +48700,19 @@
     ],
     "name": "Lilia Anguelova",
     "paper": "2610.41636"
+   }
+  ],
+  "lilian prodan": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Experimentalphysik V, Center for Electronic Correlations and Magnetism, Institute of Physics, University of Augsburg, Germany"
+    ],
+    "name": "Lilian Prodan",
+    "paper": "2611.36566"
    }
   ],
   "lillian luo": [
@@ -47162,6 +49094,18 @@
   ],
   "liujun zou": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, National University of Singapore, Singapore"
+    ],
+    "name": "Liujun Zou",
+    "paper": "2611.36504"
+   },
+   {
     "date": "2026-11-05",
     "fields": [
      "cond-mat",
@@ -47529,6 +49473,20 @@
     "paper": "2610.14480"
    }
   ],
+  "loukas grimanellis": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Division of Theoretical Physics, Ru er Bošković Institute, Croatia",
+     "Department of Mathematics, King's College London, Strand, UK"
+    ],
+    "name": "Loukas Grimanellis",
+    "paper": "2611.37865"
+   }
+  ],
   "lu yao wang": [
    {
     "date": "2026-10-15",
@@ -47598,6 +49556,19 @@
     ],
     "name": "Luca Buoninfante",
     "paper": "2611.10128"
+   }
+  ],
+  "luca chirolli": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics and Astronomy, University of Florence, Italy"
+    ],
+    "name": "Luca Chirolli",
+    "paper": "2611.37325"
    }
   ],
   "luca griguolo": [
@@ -47717,6 +49688,21 @@
     ],
     "name": "Lucas Ducastelo de C. C. Lima",
     "paper": "2610.24227"
+   }
+  ],
+  "lucas hackl": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Mathematics and Statistics, The University of Melbourne, Parkville, Australia",
+     "School of Physics, The University of Melbourne, Parkville, Australia"
+    ],
+    "name": "Lucas Hackl",
+    "paper": "2611.35170"
    }
   ],
   "lucas johns": [
@@ -48228,6 +50214,19 @@
     "paper": "2610.29857"
    }
   ],
+  "luis o manuel": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Instituto de Física Rosario (CONICET) and Facultad de Ciencias Exactas, Ingeniería y Agrimensura, Universidad Nacional de Rosario, Argentina"
+    ],
+    "name": "Luis O. Manuel",
+    "paper": "2611.36282"
+   }
+  ],
   "luis thremer": [
    {
     "date": "2026-11-25",
@@ -48388,6 +50387,21 @@
     ],
     "name": "Luke C. Rhodes",
     "paper": "2611.30968"
+   }
+  ],
+  "luke j meiler": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute for Quantum Matter, William H. Miller III Department of, Physics & Astronomy, Johns Hopkins University, Baltimore, USA",
+     "Department of Chemistry, Johns Hopkins University, Baltimore, USA",
+     "Department of Materials Science and Engineering, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Luke J. Meiler",
+    "paper": "2611.35075"
    }
   ],
   "luke lippstreu": [
@@ -49467,6 +51481,19 @@
     "paper": "2610.18086"
    }
   ],
+  "machteld e kamminga": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Debye Institute for Nanomaterials Science, Utrecht University, the Netherlands"
+    ],
+    "name": "Machteld E. Kamminga",
+    "paper": "2611.36015"
+   }
+  ],
   "maciej a nowak": [
    {
     "date": "2026-10-16",
@@ -49721,6 +51748,19 @@
     ],
     "name": "Majd Hamdan",
     "paper": "2610.12800"
+   }
+  ],
+  "majed khalaf": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Racah Institute of Physics, Hebrew University of Jerusalem, Israel"
+    ],
+    "name": "Majed Khalaf",
+    "paper": "2611.37852"
    }
   ],
   "makoto hashimoto": [
@@ -51328,6 +53368,21 @@
     "paper": "2611.20673"
    }
   ],
+  "markus a luty": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-lat",
+     "hep-th"
+    ],
+    "inst": [
+     "Center for Quantum Mathematics and Physics (QMAP)",
+     "University of California, Davis, USA"
+    ],
+    "name": "Markus A. Luty",
+    "paper": "2611.35098"
+   }
+  ],
   "markus b frob": [
    {
     "date": "2026-10-15",
@@ -51341,6 +53396,19 @@
     ],
     "name": "Markus B. Fröb",
     "paper": "2610.20398"
+   }
+  ],
+  "markus braden": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "II. Physikalisches Institut, Universität zu Köln, Germany"
+    ],
+    "name": "Markus Braden",
+    "paper": "2611.35219"
    }
   ],
   "markus frob": [
@@ -51481,6 +53549,39 @@
     "paper": "2610.16888"
    }
   ],
+  "marta cocco": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Dipartimento di Fisica e Geologia, Università di Perugia, I.N.F.N. Sezione di Perugia, Italy",
+     "Center of Gravity, Niels Bohr Institute, Copenhagen University, Denmark",
+     "Departamento de Física, Universidad de Murcia, Campus de Espinardo, Spain"
+    ],
+    "name": "Marta Cocco",
+    "paper": "2611.35107"
+   }
+  ],
+  "marta orselli": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Dipartimento di Fisica e Geologia, Università di Perugia, I.N.F.N. Sezione di Perugia, Italy",
+     "Center of Gravity, Niels Bohr Institute, Copenhagen University, Denmark"
+    ],
+    "name": "Marta Orselli",
+    "paper": "2611.35107"
+   }
+  ],
   "marten reehorst": [
    {
     "date": "2026-11-24",
@@ -51555,6 +53656,20 @@
     ],
     "name": "Martí Berenguer Mimó",
     "paper": "2610.36997"
+   }
+  ],
+  "marti perarnau llobet": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Física Teòrica: Informació i Fenòmens Quàntics, Departament de Física, Universitat Autònoma de Barcelona, Spain"
+    ],
+    "name": "Martí Perarnau-Llobet",
+    "paper": "2611.34401"
    }
   ],
   "martijn kool": [
@@ -52509,6 +54624,20 @@
     "paper": "2610.25112"
    }
   ],
+  "mate lencses": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "HUN-REN Wigner Research Centre for Physics, Hungary"
+    ],
+    "name": "Máté Lencsés",
+    "paper": "2611.36625"
+   }
+  ],
   "mateus g lima": [
    {
     "date": "2026-11-25",
@@ -53264,6 +55393,20 @@
     "paper": "2610.14165"
    }
   ],
+  "matthew yusuf": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics and Astronomy, University of Leeds, United Kingdom"
+    ],
+    "name": "Matthew Yusuf",
+    "paper": "2611.36504"
+   }
+  ],
   "matthias c hoffmann": [
    {
     "date": "2026-11-13",
@@ -53400,6 +55543,18 @@
    }
   ],
   "matti jarvinen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Institute of Theoretical Physics, Chinese Academy of Sciences"
+    ],
+    "name": "Matti Järvinen",
+    "paper": "2611.35855"
+   },
    {
     "date": "2026-11-10",
     "fields": [
@@ -54191,6 +56346,20 @@
     "paper": "2611.24288"
    }
   ],
+  "mian fu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics, Peking University, China"
+    ],
+    "name": "Mian Fu",
+    "paper": "2611.37254"
+   }
+  ],
   "mianqi wang": [
    {
     "date": "2026-10-14",
@@ -54453,6 +56622,19 @@
    }
   ],
   "michael knap": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Technical University of Munich, TUM School of Natural Sciences, Physics Department, Germany",
+     "Munich Center for Quantum Science and Technology (MCQST), Germany"
+    ],
+    "name": "Michael Knap",
+    "paper": "2611.37785"
+   },
    {
     "date": "2026-10-19",
     "fields": [
@@ -55963,6 +58145,19 @@
     "paper": "2610.20446"
    }
   ],
+  "mladen horvatic": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "organization=Laboratoire National des Champs Magnétiques Intenses, LNCMI-CNRS (UPR3228), EMFL, Univ. Grenoble Alpes, Univ. Toulouse, country=France"
+    ],
+    "name": "Mladen Horvatic",
+    "paper": "2611.35577"
+   }
+  ],
   "moein n ivaki": [
    {
     "date": "2026-11-19",
@@ -55975,6 +58170,19 @@
     ],
     "name": "Moein N. Ivaki",
     "paper": "2611.24710"
+   }
+  ],
+  "mohamed amine tag": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Laboratory of Computational Physics and Quantum Phenomena, Cheikh Larbi Tebessi university, Tebessa, Algeria"
+    ],
+    "name": "Mohamed Amine Tag",
+    "paper": "2611.37820"
    }
   ],
   "mohamed el gazzah": [
@@ -56554,6 +58762,19 @@
     ],
     "name": "Mrinmoy Basak",
     "paper": "2610.23207"
+   }
+  ],
+  "mritunjay verma": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Indian Institute of Technology Indore, India"
+    ],
+    "name": "Mritunjay Verma",
+    "paper": "2611.36448"
    }
   ],
   "mu in park": [
@@ -57253,6 +59474,20 @@
     "paper": "2611.02426"
    }
   ],
+  "n volchanskiy": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Joint Institute for Nuclear Research, Russia"
+    ],
+    "name": "N. Volchanskiy",
+    "paper": "2611.37308"
+   }
+  ],
   "n wack": [
    {
     "date": "2026-11-04",
@@ -57754,6 +59989,19 @@
     "paper": "2611.09867"
    }
   ],
+  "natalia drichko": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute for Quantum Matter, William H. Miller III Department of, Physics & Astronomy, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Natalia Drichko",
+    "paper": "2611.35075"
+   }
+  ],
   "natalia s moller": [
    {
     "date": "2026-11-06",
@@ -57990,6 +60238,19 @@
     ],
     "name": "Navid Abbasi",
     "paper": "2611.20912"
+   }
+  ],
+  "navid qureshi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institut Laue-Langevin, France"
+    ],
+    "name": "Navid Qureshi",
+    "paper": "2611.36015"
    }
   ],
   "nayan myerson jain": [
@@ -58667,6 +60928,17 @@
   ],
   "nikita d andriushin": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institut für Festkörper- und Materialphysik, Technische Universität Dresden, Germany"
+    ],
+    "name": "Nikita D. Andriushin",
+    "paper": "2611.36566"
+   },
+   {
     "date": "2026-11-18",
     "fields": [
      "cond-mat"
@@ -58818,6 +61090,20 @@
     ],
     "name": "Niklas Tausendpfund",
     "paper": "2610.15748"
+   }
+  ],
+  "niko jokela": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics and Helsinki Institute of Physics, University of Helsinki, Finland"
+    ],
+    "name": "Niko Jokela",
+    "paper": "2611.35855"
    }
   ],
   "nikodem popawski": [
@@ -59233,6 +61519,20 @@
     "paper": "2611.21043"
    }
   ],
+  "noah ring": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Boston University, Boston, U.S.A"
+    ],
+    "name": "Noah Ring",
+    "paper": "2611.35090"
+   }
+  ],
   "noam tamarin": [
    {
     "date": "2026-10-30",
@@ -59397,6 +61697,19 @@
     ],
     "name": "Norihiro Iizuka",
     "paper": "2611.19035"
+   }
+  ],
+  "norikazu tomita": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics, Faculty of Science, Yamagata University, Yamagata, Japan"
+    ],
+    "name": "Norikazu Tomita",
+    "paper": "2611.35581"
    }
   ],
   "norimasa sasabe": [
@@ -59707,6 +62020,19 @@
     "paper": "2610.30507"
    }
   ],
+  "ofri telem": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Racah Institute of Physics, Hebrew University of Jerusalem, Israel"
+    ],
+    "name": "Ofri Telem",
+    "paper": "2611.37852"
+   }
+  ],
   "ohad mamroud": [
    {
     "date": "2026-10-28",
@@ -59732,6 +62058,19 @@
     ],
     "name": "Okan Günel",
     "paper": "2610.24084"
+   }
+  ],
+  "oksana zaharko": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Laboratory for Neutron Scattering and Imaging, PSI, Switzerland"
+    ],
+    "name": "Oksana Zaharko",
+    "paper": "2611.35219"
    }
   ],
   "olaf hohm": [
@@ -60276,6 +62615,19 @@
     ],
     "name": "Orr Sela",
     "paper": "2610.40156"
+   }
+  ],
+  "osama khlaif": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Philippe Meyer Institute, Physics Department, École Normale Supérieure (ENS), Université PSL, France"
+    ],
+    "name": "Osama Khlaif",
+    "paper": "2611.36184"
    }
   ],
   "oscar bouverot dupuis": [
@@ -61169,6 +63521,19 @@
     "paper": "2611.28223"
    }
   ],
+  "padraig maderson": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Debye Institute for Nanomaterials Science, Utrecht University, the Netherlands"
+    ],
+    "name": "Padraig Maderson",
+    "paper": "2611.36015"
+   }
+  ],
   "palash singh": [
    {
     "date": "2026-10-30",
@@ -61734,6 +64099,23 @@
     "paper": "2610.41138"
    }
   ],
+  "patrick emonts": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-lat",
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Institute for Complex Quantum Systems, Ulm University, Germany",
+     "Center for Integrated Quantum Science and Technology (IQST), Ulm-Stuttgart, Germany"
+    ],
+    "name": "Patrick Emonts",
+    "paper": "2611.35237"
+   }
+  ],
   "patrick friebel": [
    {
     "date": "2026-10-14",
@@ -62061,6 +64443,28 @@
    }
   ],
   "paul steffens": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institut Laue-Langevin, France"
+    ],
+    "name": "Paul Steffens",
+    "paper": "2611.35219"
+   },
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institut Laue-Langevin, France"
+    ],
+    "name": "Paul Steffens",
+    "paper": "2611.36566"
+   },
    {
     "date": "2026-11-24",
     "fields": [
@@ -62408,6 +64812,19 @@
     "paper": "2611.17414"
    }
   ],
+  "pei hao fu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics and Astronomy, University of Florence, Italy"
+    ],
+    "name": "Pei-Hao Fu",
+    "paper": "2611.37325"
+   }
+  ],
   "pei jin": [
    {
     "date": "2026-11-09",
@@ -62463,6 +64880,17 @@
    }
   ],
   "peng cheng": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Mainz Institute for Theoretical Physics, Johannes Gutenberg-Universität, Germany"
+    ],
+    "name": "Peng Cheng",
+    "paper": "2611.36184"
+   },
    {
     "date": "2026-10-16",
     "fields": [
@@ -62861,6 +65289,17 @@
   ],
   "philip j w moll": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Max Planck Institute for the Structure and Dynamics of Matter, Hamburg, Germany"
+    ],
+    "name": "Philip J. W. Moll",
+    "paper": "2611.36575"
+   },
+   {
     "date": "2026-11-20",
     "fields": [
      "cond-mat"
@@ -63013,6 +65452,19 @@
     ],
     "name": "Philipp Stein",
     "paper": "2611.19983"
+   }
+  ],
+  "philipp werner": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics, University of Fribourg, Switzerland"
+    ],
+    "name": "Philipp Werner",
+    "paper": "2611.35336"
    }
   ],
   "philippe corboz": [
@@ -63388,6 +65840,18 @@
    }
   ],
   "pinaki sengupta": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Nanyang Technological University, Singapore"
+    ],
+    "name": "Pinaki Sengupta",
+    "paper": "2611.35342"
+   },
    {
     "date": "2026-11-25",
     "fields": [
@@ -63866,6 +66330,20 @@
    }
   ],
   "pratik chattopadhyay": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Ariel University, Israel"
+    ],
+    "name": "Pratik Chattopadhyay",
+    "paper": "2611.37144"
+   },
    {
     "date": "2026-11-19",
     "fields": [
@@ -64673,6 +67151,21 @@
     "paper": "2611.00206"
    }
   ],
+  "qun wang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Modern Physics and Anhui Center for Fundamental Sciences, in Theoretical Physics, University of Science and Technology of China, Hefei, China",
+     "School of Mechanics and Physics, Anhui University of Science and Technology, Huainan, China"
+    ],
+    "name": "Qun Wang",
+    "paper": "2611.37467"
+   }
+  ],
   "r a borzi": [
    {
     "date": "2026-10-21",
@@ -64875,6 +67368,20 @@
     "paper": "2610.22224"
    }
   ],
+  "r g g de amorim": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Faculdade de Ciências e Tecnologias em Engenharia, Universidade de Brasília, Brasília, DF, Brazil",
+     "Canadian Quantum Research Center, Kelowna, Canada"
+    ],
+    "name": "R. G. G. de Amorim",
+    "paper": "2611.37255"
+   }
+  ],
   "r grasset": [
    {
     "date": "2026-10-27",
@@ -65005,6 +67512,21 @@
     "paper": "2611.03822"
    }
   ],
+  "r n lee": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Joint Institute for Nuclear Research, Russia",
+     "Budker Institute of Nuclear Physics, Russia"
+    ],
+    "name": "R. N. Lee",
+    "paper": "2611.37308"
+   }
+  ],
   "r n zhokhov": [
    {
     "date": "2026-11-24",
@@ -65126,6 +67648,20 @@
     ],
     "name": "Rabindranath Bag",
     "paper": "2610.13346"
+   }
+  ],
+  "rachel houtz": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-lat",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, University of Florida, Gainesville, USA"
+    ],
+    "name": "Rachel Houtz",
+    "paper": "2611.35098"
    }
   ],
   "radu andrei": [
@@ -65375,6 +67911,20 @@
     ],
     "name": "Rahul Sharma",
     "paper": "2610.13107"
+   }
+  ],
+  "raivo stern": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "organization=National Institute of Chemical Physics and Biophysics, city=Tallinn, country=Estonia",
+     "organization=National High Magnetic Field Laboratory, city=Tallahassee, state=FL, country=USA"
+    ],
+    "name": "Raivo Stern",
+    "paper": "2611.35577"
    }
   ],
   "raj patil": [
@@ -66425,6 +68975,20 @@
     "paper": "2611.18840"
    }
   ],
+  "richard a battye": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Jodrell Bank Centre for Astrophysics, Department of Physics and Astronomy, University of Manchester, United Kingdom"
+    ],
+    "name": "Richard A. Battye",
+    "paper": "2611.37498"
+   }
+  ],
   "richard h j kim": [
    {
     "date": "2026-11-10",
@@ -67065,6 +69629,18 @@
   ],
   "robie a hennigar": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Centre for Particle Theory, Department of Mathematical Sciences, Durham University, UK"
+    ],
+    "name": "Robie A. Hennigar",
+    "paper": "2611.36576"
+   },
+   {
     "date": "2026-11-26",
     "fields": [
      "gr-qc",
@@ -67087,18 +69663,6 @@
     ],
     "name": "Robie A. Hennigar",
     "paper": "2611.05485"
-   },
-   {
-    "date": "2026-10-15",
-    "fields": [
-     "gr-qc",
-     "hep-th"
-    ],
-    "inst": [
-     "Centre for Particle Theory, Department of Mathematical Sciences, Durham University, UK"
-    ],
-    "name": "Robie A. Hennigar",
-    "paper": "2610.18977"
    }
   ],
   "robin croft": [
@@ -67273,6 +69837,21 @@
     "paper": "2610.16262"
    }
   ],
+  "rohit narula": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "nlin",
+     "quant-ph"
+    ],
+    "inst": [
+     "Department of Physics, Indian Institute of Technology Delhi, India"
+    ],
+    "name": "Rohit Narula",
+    "paper": "2611.35513"
+   }
+  ],
   "rohit soni": [
    {
     "date": "2026-11-24",
@@ -67357,6 +69936,19 @@
     "paper": "2611.06531"
    }
   ],
+  "romain sibille": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "PSI Center for Neutron and Muon Sciences, Switzerland"
+    ],
+    "name": "Romain Sibille",
+    "paper": "2611.36015"
+   }
+  ],
   "romain vasseur": [
    {
     "date": "2026-10-15",
@@ -67427,6 +70019,22 @@
     ],
     "name": "Roman Poberezhniuk",
     "paper": "2611.17401"
+   }
+  ],
+  "roman r rafikov": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Applied Mathematics and Theoretical Physics, University of Cambridge, UK"
+    ],
+    "name": "Roman R. Rafikov",
+    "paper": "2611.35084"
    }
   ],
   "roman zwicky": [
@@ -68642,6 +71250,20 @@
     ],
     "name": "S. Bondarenko",
     "paper": "2611.05432"
+   }
+  ],
+  "s c ulhoa": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Instituto de Física, Universidade de Brasília, Brasília, DF, Brazil",
+     "Canadian Quantum Research Center, Kelowna, Canada"
+    ],
+    "name": "S. C. Ulhoa",
+    "paper": "2611.37255"
    }
   ],
   "s cottrell": [
@@ -70347,6 +72969,19 @@
     "paper": "2610.40117"
    }
   ],
+  "santanu mandal": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Physics, Indian Institute of Technology Kanpur, India"
+    ],
+    "name": "Santanu Mandal",
+    "paper": "2611.36448"
+   }
+  ],
   "santanu pradhan": [
    {
     "date": "2026-10-15",
@@ -70405,6 +73040,20 @@
     ],
     "name": "Sanu Mishra",
     "paper": "2611.10368"
+   }
+  ],
+  "saptadip roy": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Physical Sciences, Indian Association for the Cultivation of Science, India"
+    ],
+    "name": "Saptadip Roy",
+    "paper": "2611.37172"
    }
   ],
   "saptarshi mandal": [
@@ -70641,6 +73290,21 @@
     ],
     "name": "Satoshi Nakamura",
     "paper": "2610.15602"
+   }
+  ],
+  "satoshi nawata": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Department of Physics and Center for Field Theory & Particle Physics, Fudan University, China"
+    ],
+    "name": "Satoshi Nawata",
+    "paper": "2611.36360"
    }
   ],
   "satoshi nishimoto": [
@@ -70888,6 +73552,19 @@
     ],
     "name": "Sayantan Dey",
     "paper": "2611.03207"
+   }
+  ],
+  "sayed ali akbar ghorashi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Chemistry, University of Pennsylvania, Philadelphia, USA"
+    ],
+    "name": "Sayed Ali Akbar Ghorashi",
+    "paper": "2611.35336"
    }
   ],
   "sayid mondal": [
@@ -71308,6 +73985,22 @@
   ],
   "seiji yunoki": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "physics",
+     "quant-ph"
+    ],
+    "inst": [
+     "Quantum Computational Science Research Team, RIKEN Center for Quantum Computing (RQC), Wako, Japan",
+     "Computational Quantum Matter Research Team, RIKEN Center for Emergent Matter Science (CEMS), Wako, Japan",
+     "Computational Materials Science Research Team, RIKEN Center for Computational Science (R-CCS), Kobe, Japan",
+     "Computational Condensed Matter Physics Laboratory, RIKEN Pioneering Research Institute (PRI), Wako, Japan"
+    ],
+    "name": "Seiji Yunoki",
+    "paper": "2611.36816"
+   },
+   {
     "date": "2026-11-26",
     "fields": [
      "cond-mat"
@@ -71336,6 +74029,22 @@
     "paper": "2610.13946"
    }
   ],
+  "seishiro ono": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Institute for Solid State Physics, University of Tokyo, Japan",
+     "RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS), RIKEN, Japan",
+     "RIKEN Quantum, Transformative Research Innovation Platform of RIKEN platforms (TRIP) Headquarters, RIKEN, Japan"
+    ],
+    "name": "Seishiro Ono",
+    "paper": "2611.36462"
+   }
+  ],
   "sejin kim": [
    {
     "date": "2026-11-10",
@@ -71347,6 +74056,19 @@
     ],
     "name": "Sejin Kim",
     "paper": "2611.11706"
+   }
+  ],
+  "semonti bhattacharyya": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Leiden Institute of Physics, Leiden University, the Netherlands"
+    ],
+    "name": "Semonti Bhattacharyya",
+    "paper": "2611.36015"
    }
   ],
   "semra gurtas dogan": [
@@ -72787,6 +75509,19 @@
   ],
   "shi feng": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Technical University of Munich, TUM School of Natural Sciences, Physics Department, Germany",
+     "Munich Center for Quantum Science and Technology (MCQST), Germany"
+    ],
+    "name": "Shi Feng",
+    "paper": "2611.37785"
+   },
+   {
     "date": "2026-10-15",
     "fields": [
      "cond-mat"
@@ -73730,6 +76465,21 @@
     ],
     "name": "Shruti Chakravarty",
     "paper": "2611.23500"
+   }
+  ],
+  "shu chen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, China",
+     "School of Physical Sciences, University of Chinese Academy of, Sciences, China"
+    ],
+    "name": "Shu Chen",
+    "paper": "2611.37401"
    }
   ],
   "shu heng shao": [
@@ -74702,6 +77452,20 @@
     "paper": "2611.21843"
    }
   ],
+  "simon f ross": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Centre for Particle Theory, Department of Mathematical Sciences, Durham University, UK"
+    ],
+    "name": "Simon F. Ross",
+    "paper": "2611.36576"
+   }
+  ],
   "simon lieu": [
    {
     "date": "2026-11-20",
@@ -74882,6 +77646,18 @@
    }
   ],
   "sing lam wong": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics and Astronomy, University of British Columbia, Vancouver, Canada",
+     "Quantum Matter Institute, University of British Columbia, Vancouver, Canada"
+    ],
+    "name": "Sing Lam Wong",
+    "paper": "2611.37788"
+   },
    {
     "date": "2026-10-19",
     "fields": [
@@ -75088,6 +77864,21 @@
     ],
     "name": "Sneh Pancholi",
     "paper": "2610.35790"
+   }
+  ],
+  "so matsuura": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Hiyoshi Departments of Physics, and Research and Education Center for Natural Sciences, Keio University, Yokohama, Japan"
+    ],
+    "name": "So Matsuura",
+    "paper": "2611.36863"
    }
   ],
   "sofie martins": [
@@ -75457,6 +78248,19 @@
     ],
     "name": "Sophie Beck",
     "paper": "2610.38025"
+   }
+  ],
+  "sophie rodehutskors": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Max Planck Institute for the Structure and Dynamics of Matter, Hamburg, Germany"
+    ],
+    "name": "Sophie Rodehutskors",
+    "paper": "2611.36575"
    }
   ],
   "soren schlichting": [
@@ -78776,6 +81580,22 @@
     "paper": "2611.27819"
    }
   ],
+  "taotao qiu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics, Huazhong University of Science and Technology, Wuhan, China"
+    ],
+    "name": "Taotao Qiu",
+    "paper": "2611.37037"
+   }
+  ],
   "taozhi guo": [
    {
     "date": "2026-11-03",
@@ -78834,6 +81654,20 @@
    }
   ],
   "taro kimura": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Université Bourgogne Europe, CNRS, France",
+     "Institut Universitaire de France (IUF), France"
+    ],
+    "name": "Taro Kimura",
+    "paper": "2611.36360"
+   },
    {
     "date": "2026-11-17",
     "fields": [
@@ -79807,6 +82641,19 @@
     "paper": "2611.18237"
    }
   ],
+  "thomas olsen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "CAMD, Department of Physics, Technical University of Denmark, Denmark"
+    ],
+    "name": "Thomas Olsen",
+    "paper": "2611.37449"
+   }
+  ],
   "thomas p devereaux": [
    {
     "date": "2026-11-13",
@@ -80363,6 +83210,22 @@
     "paper": "2610.28231"
    }
   ],
+  "timothy cohen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-lat",
+     "hep-th"
+    ],
+    "inst": [
+     "Institute for Fundamental Science",
+     "University of Oregon, Eugene, USA",
+     "Theoretical Physics Department, CERN, CH"
+    ],
+    "name": "Timothy Cohen",
+    "paper": "2611.35098"
+   }
+  ],
   "timothy h hsieh": [
    {
     "date": "2026-10-15",
@@ -80375,6 +83238,19 @@
     ],
     "name": "Timothy H. Hsieh",
     "paper": "2610.18983"
+   }
+  ],
+  "timothy moy": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "University of Sheffield Hicks Building, Hounsfield Rd"
+    ],
+    "name": "Timothy Moy",
+    "paper": "2611.35257"
    }
   ],
   "timothy reeder": [
@@ -80481,6 +83357,17 @@
    }
   ],
   "titus neupert": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute of Physics, University of Zürich, Switzerland"
+    ],
+    "name": "Titus Neupert",
+    "paper": "2611.35083"
+   },
    {
     "date": "2026-11-06",
     "fields": [
@@ -81190,6 +84077,23 @@
     "paper": "2610.40877"
    }
   ],
+  "toshifumi noumi": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Graduate School of Arts and Sciences, The University of Tokyo, Komaba, Meguro-ku, Japan",
+     "RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS), RIKEN, Japan"
+    ],
+    "name": "Toshifumi Noumi",
+    "paper": "2611.35959"
+   }
+  ],
   "toshihiro ota": [
    {
     "date": "2026-10-21",
@@ -81422,6 +84326,22 @@
     "paper": "2610.36035"
    }
   ],
+  "troels harmark": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Center of Gravity, Niels Bohr Institute, Copenhagen University, Denmark",
+     "Nordita, KTH Royal Institute of Technology and Stockholm University"
+    ],
+    "name": "Troels Harmark",
+    "paper": "2611.35107"
+   }
+  ],
   "trung v phan": [
    {
     "date": "2026-11-17",
@@ -81434,6 +84354,21 @@
     ],
     "name": "Trung V. Phan",
     "paper": "2611.19646"
+   }
+  ],
+  "tsutomu t yanagida": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Kavli Institute for the Physics and Mathematics of the Universe (WPI), UTIAS, The University of Tokyo, Japan"
+    ],
+    "name": "Tsutomu T. Yanagida",
+    "paper": "2611.37441"
    }
   ],
   "tsuyoshi okubo": [
@@ -81493,6 +84428,21 @@
     ],
     "name": "Tyler J. Slade",
     "paper": "2610.27430"
+   }
+  ],
+  "tyrel m mcqueen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute for Quantum Matter, William H. Miller III Department of, Physics & Astronomy, Johns Hopkins University, Baltimore, USA",
+     "Department of Chemistry, Johns Hopkins University, Baltimore, USA",
+     "Department of Materials Science and Engineering, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Tyrel M. McQueen",
+    "paper": "2611.35075"
    }
   ],
   "u staub": [
@@ -82696,6 +85646,24 @@
     "paper": "2610.19959"
    }
   ],
+  "vasilios zarikas": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-ph",
+     "hep-th",
+     "math",
+     "math-ph",
+     "quant-ph"
+    ],
+    "inst": [
+     "Department of Mathematics, University of Thessaly, Lamia, Greece"
+    ],
+    "name": "Vasilios Zarikas",
+    "paper": "2611.36320"
+   }
+  ],
   "vatsal garg": [
    {
     "date": "2026-10-23",
@@ -82826,6 +85794,20 @@
     ],
     "name": "Verena Koeder",
     "paper": "2611.15795"
+   }
+  ],
+  "veronica j stewart": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute for Quantum Matter, William H. Miller III Department of, Physics & Astronomy, Johns Hopkins University, Baltimore, USA",
+     "Department of Chemistry, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Veronica J. Stewart",
+    "paper": "2611.35075"
    }
   ],
   "veronique brouet": [
@@ -83158,6 +86140,21 @@
     "paper": "2610.20452"
    }
   ],
+  "vincent lahoche": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Université Paris-Saclay, CEA, Palaiseau, France"
+    ],
+    "name": "Vincent Lahoche",
+    "paper": "2611.37324"
+   }
+  ],
   "vincent polewczyk": [
    {
     "date": "2026-10-19",
@@ -83226,6 +86223,19 @@
     ],
     "name": "Vinod Kumar",
     "paper": "2610.13107"
+   }
+  ],
+  "viorel felea": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute of Applied Physics, Moldova State University, Republic of Moldova"
+    ],
+    "name": "Viorel Felea",
+    "paper": "2611.36566"
    }
   ],
   "vipul kumar": [
@@ -83514,6 +86524,19 @@
     "paper": "2610.24247"
    }
   ],
+  "vladimir pomjakushin": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Laboratory for Neutron Scattering and Imaging, PSI, Switzerland"
+    ],
+    "name": "Vladimir Pomjakushin",
+    "paper": "2611.35219"
+   }
+  ],
   "vladimir rosenhaus": [
    {
     "date": "2026-10-15",
@@ -83544,6 +86567,18 @@
    }
   ],
   "vladimir tsurkan": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Experimentalphysik V, Center for Electronic Correlations and Magnetism, Institute of Physics, University of Augsburg, Germany",
+     "Institute of Applied Physics, Moldova State University, Republic of Moldova"
+    ],
+    "name": "Vladimir Tsurkan",
+    "paper": "2611.36566"
+   },
    {
     "date": "2026-11-17",
     "fields": [
@@ -83713,6 +86748,22 @@
     "paper": "2610.37780"
    }
   ],
+  "vyacheslav lysov": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Center for Mathematics and Interdisciplinary Sciences, Fudan University, Shanghai, China",
+     "Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS), Shanghai, China"
+    ],
+    "name": "Vyacheslav Lysov",
+    "paper": "2611.36915"
+   }
+  ],
   "w knafo": [
    {
     "date": "2026-11-11",
@@ -83728,6 +86779,19 @@
    }
   ],
   "w zhu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "Institute of Natural Sciences, Westlake Institute for Advanced Study, China",
+     "Department of Physics, School of Science, Westlake University, China"
+    ],
+    "name": "W. Zhu",
+    "paper": "2611.36504"
+   },
    {
     "date": "2026-11-06",
     "fields": [
@@ -84457,6 +87521,22 @@
     "paper": "2610.21154"
    }
   ],
+  "weixin cai": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "gr-qc",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics, Huazhong University of Science and Technology, Wuhan, China"
+    ],
+    "name": "Weixin Cai",
+    "paper": "2611.37037"
+   }
+  ],
   "weiyi pan": [
    {
     "date": "2026-10-27",
@@ -84498,6 +87578,21 @@
     ],
     "name": "Welberth Kennedy",
     "paper": "2611.16988"
+   }
+  ],
+  "wen bo dong": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Modern Physics and Anhui Center for Fundamental Sciences, in Theoretical Physics, University of Science and Technology of China, Hefei, China",
+     "Institut für Theoretische Physik, Johann Wolfgang Goethe-Universität, Germany"
+    ],
+    "name": "Wen-Bo Dong",
+    "paper": "2611.37467"
    }
   ],
   "wen hao bian": [
@@ -84700,6 +87795,20 @@
     "paper": "2611.04815"
    }
   ],
+  "wenni zheng": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics and Shing-Tung Yau Center, Southeast University, Nanjing, China"
+    ],
+    "name": "Wenni Zheng",
+    "paper": "2611.36471"
+   }
+  ],
   "wenqi ke": [
    {
     "date": "2026-11-11",
@@ -84728,6 +87837,33 @@
     ],
     "name": "Wenqi Ke",
     "paper": "2611.12363"
+   }
+  ],
+  "wenqing xie": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Department of Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China",
+     "Center for Theoretical Condensed Matter Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China"
+    ],
+    "name": "Wenqing Xie",
+    "paper": "2611.36462"
+   },
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China",
+     "Center for Theoretical Condensed Matter Physics, Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China"
+    ],
+    "name": "Wenqing Xie",
+    "paper": "2611.37788"
    }
   ],
   "wentai deng": [
@@ -85021,6 +88157,20 @@
     "paper": "2610.39059"
    }
   ],
+  "willian m h natori": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Gleb Wataghin Institute of Physics, University of Campinas, Campinas, Brazil"
+    ],
+    "name": "Willian M. H. Natori",
+    "paper": "2611.37785"
+   }
+  ],
   "willy izquierdo": [
    {
     "date": "2026-11-03",
@@ -85188,6 +88338,21 @@
     ],
     "name": "Wuzhou Yin",
     "paper": "2611.20919"
+   }
+  ],
+  "wyatt l bunstine": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute for Quantum Matter, William H. Miller III Department of, Physics & Astronomy, Johns Hopkins University, Baltimore, USA",
+     "Department of Chemistry, Johns Hopkins University, Baltimore, USA",
+     "Department of Materials Science and Engineering, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Wyatt L. Bunstine",
+    "paper": "2611.35075"
    }
   ],
   "x c xie": [
@@ -85902,6 +89067,20 @@
     "paper": "2610.32123"
    }
   ],
+  "xiaotong chen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "School of Physics Science and Engineering, Tongji University, P. R. China",
+     "Tsung-Dao Lee Institute, Shanghai Jiao Tong University, Shanghai, China"
+    ],
+    "name": "Xiaotong Chen",
+    "paper": "2611.35856"
+   }
+  ],
   "xiaoxiang xi": [
    {
     "date": "2026-11-18",
@@ -86125,6 +89304,21 @@
    }
   ],
   "xin wang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Dipartimento di Fisica e Astronomia ``Galileo Galilei''",
+     "Università degli Studi di Padova, Italy",
+     "INFN, Sezione di Padova, Italy"
+    ],
+    "name": "Xin Wang",
+    "paper": "2611.37441"
+   },
    {
     "date": "2026-11-26",
     "fields": [
@@ -86665,6 +89859,20 @@
     ],
     "name": "Xu-Dong Dai",
     "paper": "2611.13098"
+   }
+  ],
+  "xu feng": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "School of Physics, Peking University, China"
+    ],
+    "name": "Xu Feng",
+    "paper": "2611.37401"
    }
   ],
   "xu guang zhou": [
@@ -87232,6 +90440,17 @@
   ],
   "ya hui zhang": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "William H. Miller III Department of Physics and Astronomy, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Ya-Hui Zhang",
+    "paper": "2611.37958"
+   },
+   {
     "date": "2026-11-26",
     "fields": [
      "cond-mat"
@@ -87252,17 +90471,6 @@
     ],
     "name": "Ya-Hui Zhang",
     "paper": "2611.31242"
-   },
-   {
-    "date": "2026-10-30",
-    "fields": [
-     "cond-mat"
-    ],
-    "inst": [
-     "William H. Miller III Department of Physics and Astronomy, Johns Hopkins University, Baltimore, Maryland, USA"
-    ],
-    "name": "Ya-Hui Zhang",
-    "paper": "2610.40657"
    }
   ],
   "ya wen sun": [
@@ -87293,6 +90501,21 @@
     ],
     "name": "Yağ\\izhan Şahin",
     "paper": "2611.33186"
+   }
+  ],
+  "yale yauk": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Max-Planck-Institut für Quantenoptik, Germany",
+     "Munich Center for Quantum Science and Technology (MCQST), Germany"
+    ],
+    "name": "Yale Yauk",
+    "paper": "2611.35170"
    }
   ],
   "yan chen": [
@@ -87777,6 +91000,20 @@
     ],
     "name": "Yang Zhou",
     "paper": "2610.18086"
+   }
+  ],
+  "yangfeng guo": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "State Key Laboratory of Quantum Functional Materials, School of Physical Science and Technology, ShanghaiTech University, China",
+     "ShanghaiTech Laboratory for Topological Physics, ShanghaiTech University, China"
+    ],
+    "name": "Yangfeng Guo",
+    "paper": "2611.36015"
    }
   ],
   "yanhong wang": [
@@ -88474,6 +91711,21 @@
     "paper": "2611.06215"
    }
   ],
+  "yi liang yin": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "Department of Modern Physics and Anhui Center for Fundamental Sciences, in Theoretical Physics, University of Science and Technology of China, Hefei, China",
+     "Institut für Theoretische Physik, Johann Wolfgang Goethe-Universität, Germany"
+    ],
+    "name": "Yi-Liang Yin",
+    "paper": "2611.37467"
+   }
+  ],
   "yi ling": [
    {
     "date": "2026-11-03",
@@ -88986,6 +92238,19 @@
     ],
     "name": "Yiming Liu",
     "paper": "2611.04304"
+   }
+  ],
+  "yiming wang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Department of Physics & Astronomy, Extreme Quantum Materials Alliance, Smalley-Curl Institute, Rice University, Houston, USA"
+    ],
+    "name": "Yiming Wang",
+    "paper": "2611.35856"
    }
   ],
   "yimu bao": [
@@ -90201,6 +93466,19 @@
     "paper": "2610.19963"
    }
   ],
+  "yoshihiko ihara": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "organization=Department of Physics, Faculty of Science, Hokkaido University, city=Sapporo, country=Japan"
+    ],
+    "name": "Yoshihiko Ihara",
+    "paper": "2611.35577"
+   }
+  ],
   "yoshihiko nishikawa": [
    {
     "date": "2026-10-20",
@@ -90630,6 +93908,19 @@
     "paper": "2610.28198"
    }
   ],
+  "yu ge chen": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Institute for Quantum Science and Technology, Shanghai University, China"
+    ],
+    "name": "Yu-Ge Chen",
+    "paper": "2611.37620"
+   }
+  ],
   "yu hang jin": [
    {
     "date": "2026-11-24",
@@ -91023,6 +94314,20 @@
     "paper": "2610.17984"
    }
   ],
+  "yuan da liao": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Department of Physics and HK Institute of Quantum Science & Technology, The University of Hong Kong, Hong Kong SAR, China"
+    ],
+    "name": "Yuan Da Liao",
+    "paper": "2611.37075"
+   }
+  ],
   "yuan fang": [
    {
     "date": "2026-11-10",
@@ -91117,6 +94422,21 @@
     ],
     "name": "Yuan Sun",
     "paper": "2610.21154"
+   }
+  ],
+  "yuan tai wang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Interdisciplinary Center for Theoretical Study, University of Science and Technology of China, China",
+     "Peng Huanwu Center for Fundamental Theory, China"
+    ],
+    "name": "Yuan-Tai Wang",
+    "paper": "2611.36471"
    }
   ],
   "yuan tang": [
@@ -91321,6 +94641,19 @@
     ],
     "name": "Yuanyuan Fang",
     "paper": "2610.34752"
+   }
+  ],
+  "yuanyuan xu": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Institute for Quantum Matter, William H. Miller III Department of, Physics & Astronomy, Johns Hopkins University, Baltimore, USA"
+    ],
+    "name": "Yuanyuan Xu",
+    "paper": "2611.35075"
    }
   ],
   "yubing qian": [
@@ -92027,6 +95360,19 @@
   ],
   "yuma furuta": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "math",
+     "math-ph"
+    ],
+    "inst": [
+     "Institute for Advanced Study, Kyushu University, Japan"
+    ],
+    "name": "Yuma Furuta",
+    "paper": "2611.36863"
+   },
+   {
     "date": "2026-11-26",
     "fields": [
      "cond-mat",
@@ -92049,20 +95395,6 @@
     ],
     "name": "Yuma Furuta",
     "paper": "2611.27002"
-   },
-   {
-    "date": "2026-11-23",
-    "fields": [
-     "cond-mat",
-     "hep-th",
-     "math",
-     "math-ph"
-    ],
-    "inst": [
-     "Institute for Advanced Study, Kyushu University, Japan"
-    ],
-    "name": "Yuma Furuta",
-    "paper": "2611.27378"
    }
   ],
   "yuma uematsu": [
@@ -92715,6 +96047,20 @@
     "paper": "2611.03805"
    }
   ],
+  "yuvraj dhunna": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "gr-qc",
+     "hep-th"
+    ],
+    "inst": [
+     "Centre for Particle Theory, Department of Mathematical Sciences, Durham University, UK"
+    ],
+    "name": "Yuvraj Dhunna",
+    "paper": "2611.36576"
+   }
+  ],
   "yuxin wang": [
    {
     "date": "2026-10-16",
@@ -92944,6 +96290,19 @@
     "paper": "2610.14857"
    }
   ],
+  "z w wang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "National Laboratory of Solid State Microstructures and Department of, Physics, Nanjing University, China"
+    ],
+    "name": "Z. W. Wang",
+    "paper": "2611.36192"
+   }
+  ],
   "z y meng": [
    {
     "date": "2026-11-17",
@@ -93077,6 +96436,19 @@
     ],
     "name": "Zahra Pezhman",
     "paper": "2610.31297"
+   }
+  ],
+  "zahrasadat ghazinezhad": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "II. Physikalisches Institut, Universität zu Köln, Germany"
+    ],
+    "name": "Zahrasadat Ghazinezhad",
+    "paper": "2611.35219"
    }
   ],
   "zanya gonzalez tellez": [
@@ -94229,6 +97601,22 @@
     "paper": "2611.08586"
    }
   ],
+  "zhexing kang": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th",
+     "quant-ph"
+    ],
+    "inst": [
+     "Department of Physics, University of Illinois at Urbana-Champaign, USA",
+     "Department of Mathematics, University of Illinois at Urbana-Champaign, USA",
+     "School of Physics, The University of Melbourne, Parkville, Australia"
+    ],
+    "name": "Zhexing Kang",
+    "paper": "2611.35170"
+   }
+  ],
   "zhi chao li": [
    {
     "date": "2026-10-28",
@@ -94497,6 +97885,17 @@
   ],
   "zhihao duan": [
    {
+    "date": "2026-11-30",
+    "fields": [
+     "hep-th"
+    ],
+    "inst": [
+     "Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS), China"
+    ],
+    "name": "Zhihao Duan",
+    "paper": "2611.36184"
+   },
+   {
     "date": "2026-11-18",
     "fields": [
      "hep-th"
@@ -94730,6 +98129,19 @@
     ],
     "name": "Zhiyu Zhou",
     "paper": "2610.39218"
+   }
+  ],
+  "zhiyuan cheng": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat"
+    ],
+    "inst": [
+     "Leiden Institute of Physics, Leiden University, the Netherlands"
+    ],
+    "name": "Zhiyuan Cheng",
+    "paper": "2611.36015"
    }
   ],
   "zhiyuan sun": [
@@ -95109,6 +98521,19 @@
    }
   ],
   "zi yang meng": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "quant-ph"
+    ],
+    "inst": [
+     "Department of Physics and HK Institute of Quantum Science & Technology, The University of Hong Kong, Hong Kong SAR, China",
+     "State Key Laboratory of Optical Quantum Materials, The University of Hong Kong, Hong Kong SAR, China"
+    ],
+    "name": "Zi Yang Meng",
+    "paper": "2611.37075"
+   },
    {
     "date": "2026-11-20",
     "fields": [
@@ -95546,6 +98971,36 @@
     ],
     "name": "Ziyue Qi",
     "paper": "2611.17217"
+   }
+  ],
+  "zizhuo zhao": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "astro-ph",
+     "hep-ph",
+     "hep-th"
+    ],
+    "inst": [
+     "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China",
+     "Taiji Laboratory for Gravitational Wave Universe (Beijing/Hangzhou), University of Chinese Academy of Sciences (UCAS), Beijing, China"
+    ],
+    "name": "Zizhuo Zhao",
+    "paper": "2611.35596"
+   }
+  ],
+  "zlatko papic": [
+   {
+    "date": "2026-11-30",
+    "fields": [
+     "cond-mat",
+     "hep-th"
+    ],
+    "inst": [
+     "School of Physics and Astronomy, University of Leeds, United Kingdom"
+    ],
+    "name": "Zlatko Papić",
+    "paper": "2611.36504"
    }
   ],
   "zohar komargodski": [
